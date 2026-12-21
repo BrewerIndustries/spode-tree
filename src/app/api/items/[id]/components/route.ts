@@ -1,5 +1,5 @@
 import { NextRequest } from "next/server";
-import { listItems, setComponents } from "@/lib/db";
+import { getItem, setComponents } from "@/lib/db";
 import { bad, body, json, notFound, type Ctx } from "@/lib/http";
 import type { Component } from "@/lib/types";
 
@@ -9,7 +9,7 @@ export const dynamic = "force-dynamic";
 // { components: [{ id, qty }] } — replaces what the set contains.
 export async function PUT(req: NextRequest, { params }: Ctx) {
   const { id } = await params;
-  const set = listItems().find((i) => i.id === id);
+  const set = getItem(id);
   if (!set) return notFound();
   if (!set.isSet) return bad("only sets have contents");
   const b = await body(req);
@@ -21,5 +21,5 @@ export async function PUT(req: NextRequest, { params }: Ctx) {
     comps.push({ id: c.id, qty: c.qty });
   }
   setComponents(id, comps);
-  return json({ item: listItems().find((i) => i.id === id) });
+  return json({ item: getItem(id) });
 }

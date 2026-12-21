@@ -1,8 +1,9 @@
-import Inventory from "@/components/Inventory";
-import { listItems } from "@/lib/db";
+import Hub from "@/components/Hub";
+import { areaStats } from "@/lib/db";
+import { topAreas } from "@/lib/areas";
 
 export const dynamic = "force-dynamic";
 
 export default function Home() {
-  return <Inventory initial={listItems()} />;
+  return <Hub areaKeys={topAreas().map((a) => a.key)} stats={areaStats()} />;
 }

@@ -1,21 +1,27 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import type { Area } from "@/lib/areas";
 import { collectionColor, type Component, type Derived, type Item } from "@/lib/types";
+import Photo from "./Photo";
+import PhotoPicker from "./PhotoPicker";
 
 type Props = {
   item: Derived;
+  area: Area;
   all: Derived[];
   onOpen: (id: string) => void;
   onClose: () => void;
-  onPatch: (change: Partial<Pick<Item, "owned" | "qty" | "note">>) => void;
+  onPatch: (change: Partial<Pick<Item, "owned" | "qty" | "note" | "wish">>) => void;
+  onReplace: (item: Item) => void;
   onSaveComponents: (components: Component[]) => Promise<void>;
   onDelete?: () => void;
 };
 
-export default function ItemSheet({ item, all, onOpen, onClose, onPatch, onSaveComponents, onDelete }: Props) {
+export default function ItemSheet({ item, area, all, onOpen, onClose, onPatch, onReplace, onSaveComponents, onDelete }: Props) {
   const [note, setNote] = useState(item.note);
   const [editing, setEditing] = useState(item.isSet && item.components.length === 0);
+  const [picking, setPicking] = useState(false);
   const byId = useMemo(() => new Map(all.map((i) => [i.id, i])), [all]);
 
   useEffect(() => {
@@ -31,17 +37,26 @@ export default function ItemSheet({ item, all, onOpen, onClose, onPatch, onSaveC
     <div className="backdrop" onClick={onClose}>
       <div className="panel overflow-hidden" onClick={(e) => e.stopPropagation()} role="dialog" aria-label={item.name}>
         <div className="photo !aspect-[4/3]">
-          {item.image ? (
-            // eslint-disable-next-line @next/next/no-img-element
-            <img src={item.image} alt={item.name} />
-          ) : (
-            <span className="placeholder" aria-hidden>🎄</span>
-          )}
+          <Photo src={item.image} alt={item.name} emoji={area.emoji} lazy={false} />
           <button className="btn btn-sm absolute left-3 top-3" onClick={onClose}>
             Close
           </button>
+          <button className="btn btn-sm absolute bottom-3 right-3 opacity-90" onClick={() => setPicking(true)}>
+            Change photo
+          </button>
         </div>
         <div className="space-y-4 p-5">
+          {picking && (
+            <PhotoPicker
+              item={item}
+              hint={area.searchHint}
+              onCancel={() => setPicking(false)}
+              onDone={(it) => {
+                onReplace(it);
+                setPicking(false);
+              }}
+            />
+          )}
           <div>
             <h2 className="serif text-xl font-semibold leading-snug">{item.name}</h2>
             <p className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-[var(--muted)]">
@@ -80,6 +95,12 @@ export default function ItemSheet({ item, all, onOpen, onClose, onPatch, onSaveC
                 </div>
               )}
             </div>
+            {!item.owned && (
+              <label className="mt-2.5 flex items-center gap-2.5 border-t border-[var(--line)] pt-2.5 font-semibold">
+                <input type="checkbox" className="h-5 w-5 accent-[var(--accent)]" checked={item.wish} onChange={(e) => onPatch({ wish: e.target.checked })} />
+                {item.wish ? "♥ On my wishlist" : "♡ Add to wishlist"}
+              </label>
+            )}
             {item.viaQty > 0 && (
               <p className="mt-2 text-sm text-[var(--good)]">
                 ✓ {item.viaQty} through sets you own{item.owned && ` · ${item.total} in all`}
@@ -134,7 +155,7 @@ export default function ItemSheet({ item, all, onOpen, onClose, onPatch, onSaveC
             <span className="mb-1 block font-semibold">My notes</span>
             <textarea
               className="field min-h-[72px]"
-              placeholder="Condition, where it came from, a price to watch for…"
+              placeholder={area.parent === "bourbon" ? "Where bought, price, opened or sealed, tasting notes…" : "Condition, where it came from, a price to watch for…"}
               value={note}
               onChange={(e) => setNote(e.target.value)}
               onBlur={saveNote}
@@ -144,9 +165,9 @@ export default function ItemSheet({ item, all, onOpen, onClose, onPatch, onSaveC
           {onDelete && (
             <button
               className="btn btn-sm btn-danger"
-              onClick={() => confirm(`Delete “${item.name}”? This removes the piece you added.`) && onDelete()}
+              onClick={() => confirm(`Delete “${item.name}”? This removes what you added.`) && onDelete()}
             >
-              Delete this {item.isSet ? "set" : "piece"}
+              Delete this {item.isSet ? "set" : area.unit[0]}
             </button>
           )}
         </div>
@@ -157,13 +178,8 @@ export default function ItemSheet({ item, all, onOpen, onClose, onPatch, onSaveC
 
 function Thumb({ piece }: { piece: Derived }) {
   return (
-    <span className="flex h-10 w-10 flex-none items-center justify-center overflow-hidden rounded-lg bg-[var(--photo)]">
-      {piece.image ? (
-        // eslint-disable-next-line @next/next/no-img-element
-        <img src={piece.image} alt="" className="h-full w-full object-contain p-0.5" loading="lazy" />
-      ) : (
-        <span aria-hidden>🎄</span>
-      )}
+    <span className="thumb flex h-10 w-10 flex-none items-center justify-center overflow-hidden rounded-lg bg-[var(--photo)]">
+      <Photo src={piece.image} emoji="🎄" className="h-full w-full object-contain p-0.5" />
     </span>
   );
 }

@@ -1,0 +1,202 @@
+[
+ {
+  "id": "pen-core-four-grain",
+  "name": "Penelope Four Grain",
+  "collection": "Core",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "Straight bourbon \u00b7 corn, wheat, rye, malt \u00b7 80 proof"
+ },
+ {
+  "id": "pen-core-barrel-strength",
+  "name": "Penelope Barrel Strength",
+  "collection": "Core",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "Four-grain straight bourbon \u00b7 uncut \u00b7 batch proofs ~112\u2013116 \u00b7 note the batch in My notes"
+ },
+ {
+  "id": "pen-core-barrel-strength-7-year",
+  "name": "Penelope Barrel Strength 7-Year",
+  "collection": "Core",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "Uncut \u00b7 7 years \u00b7 2026"
+ },
+ {
+  "id": "pen-core-architect",
+  "name": "Penelope Architect",
+  "collection": "Core",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "104 proof \u00b7 finished on French oak staves"
+ },
+ {
+  "id": "pen-core-toasted-bourbon",
+  "name": "Penelope Toasted Bourbon",
+  "collection": "Core",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "100 proof \u00b7 finished in toasted barrels \u00b7 5 years"
+ },
+ {
+  "id": "pen-core-toasted-rye",
+  "name": "Penelope Toasted Rye",
+  "collection": "Core",
+  "type": "Rye",
+  "status": "current",
+  "notes": "100 proof \u00b7 6 years"
+ },
+ {
+  "id": "pen-core-wheated",
+  "name": "Penelope Wheated",
+  "collection": "Core",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "Wheated straight bourbon"
+ },
+ {
+  "id": "pen-classic-series-kentucky-straight-bourbon",
+  "name": "Penelope Kentucky Straight Bourbon",
+  "collection": "Classic Series",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "92 proof \u00b7 2026"
+ },
+ {
+  "id": "pen-classic-series-straight-rye",
+  "name": "Penelope Straight Rye",
+  "collection": "Classic Series",
+  "type": "Rye",
+  "status": "current",
+  "notes": "92 proof \u00b7 2026"
+ },
+ {
+  "id": "pen-cooper-series-ros-cask-finish",
+  "name": "Penelope Ros\u00e9 Cask Finish",
+  "collection": "Cooper Series",
+  "type": "Finished Bourbon",
+  "status": "current",
+  "notes": "Finished in ros\u00e9 wine casks \u00b7 94 proof \u00b7 first Cooper Series release"
+ },
+ {
+  "id": "pen-cooper-series-riviera",
+  "name": "Penelope Riviera",
+  "collection": "Cooper Series",
+  "type": "Finished Bourbon",
+  "status": "current",
+  "notes": "Finished in Spanish ros\u00e9 wine casks"
+ },
+ {
+  "id": "pen-cooper-series-valencia",
+  "name": "Penelope Valencia",
+  "collection": "Cooper Series",
+  "type": "Finished Bourbon",
+  "status": "current",
+  "notes": "Finished in Spanish orange-wine casks \u00b7 ~95 proof"
+ },
+ {
+  "id": "pen-cooper-series-tokaji",
+  "name": "Penelope Tokaji",
+  "collection": "Cooper Series",
+  "type": "Rye",
+  "status": "current",
+  "notes": "Rye finished in Hungarian Tokaji wine casks \u00b7 8 years \u00b7 ~107 proof"
+ },
+ {
+  "id": "pen-cooper-series-rio",
+  "name": "Penelope Rio",
+  "collection": "Cooper Series",
+  "type": "Finished Bourbon",
+  "status": "current",
+  "notes": "Double finished in American honey and Brazilian oak casks \u00b7 98 proof"
+ },
+ {
+  "id": "pen-cooper-series-havana",
+  "name": "Penelope Havana",
+  "collection": "Cooper Series",
+  "type": "Finished Bourbon",
+  "status": "current",
+  "notes": "Finished in Caribbean rum and maple syrup casks"
+ },
+ {
+  "id": "pen-cooper-series-madagascar",
+  "name": "Penelope Madagascar",
+  "collection": "Cooper Series",
+  "type": "Finished Bourbon",
+  "status": "current",
+  "notes": "99 proof \u00b7 Four Grain base \u00b7 November 2026"
+ },
+ {
+  "id": "pen-estate-collection-founders-reserve",
+  "name": "Penelope Founders Reserve",
+  "collection": "Estate Collection",
+  "type": "Wheat Whiskey",
+  "status": "current",
+  "notes": "Straight wheat whiskey (95% wheat) \u00b7 11 years \u00b7 cask strength \u00b7 lots B\u2013F (107.6\u2013118.4 proof) \u00b7 note the lot"
+ },
+ {
+  "id": "pen-estate-collection-private-select",
+  "name": "Penelope Private Select",
+  "collection": "Estate Collection",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "9-year straight bourbon blend \u00b7 101.2 proof \u00b7 annual"
+ },
+ {
+  "id": "pen-estate-collection-single-barrel-21",
+  "name": "Penelope Single Barrel 21%",
+  "collection": "Estate Collection",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "10 years \u00b7 21% rye \u00b7 98 proof"
+ },
+ {
+  "id": "pen-estate-collection-single-barrel-36",
+  "name": "Penelope Single Barrel 36%",
+  "collection": "Estate Collection",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "10 years \u00b7 36% rye \u00b7 105 proof"
+ },
+ {
+  "id": "pen-architects-of-golf-hole-1",
+  "name": "Penelope Hole 1",
+  "collection": "Architects of Golf",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "94 proof \u00b7 2026 trio"
+ },
+ {
+  "id": "pen-architects-of-golf-hole-2",
+  "name": "Penelope Hole 2",
+  "collection": "Architects of Golf",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "94 proof \u00b7 2026 trio"
+ },
+ {
+  "id": "pen-architects-of-golf-hole-3",
+  "name": "Penelope Hole 3",
+  "collection": "Architects of Golf",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "94 proof \u00b7 2026 trio"
+ },
+ {
+  "id": "pen-ready-to-pour-peach-old-fashioned",
+  "name": "Penelope Peach Old Fashioned",
+  "collection": "Ready to Pour",
+  "type": "Cocktail",
+  "status": "current",
+  "notes": "Bottled cocktail"
+ },
+ {
+  "id": "pen-ready-to-pour-black-walnut-old-fashioned",
+  "name": "Penelope Black Walnut Old Fashioned",
+  "collection": "Ready to Pour",
+  "type": "Cocktail",
+  "status": "current",
+  "notes": "Bottled cocktail"
+ }
+]
