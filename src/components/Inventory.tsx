@@ -118,7 +118,7 @@ export default function Inventory({ areaKey, initial }: { areaKey: string; initi
   const sets = derived.filter((i) => i.isSet);
   const wishCount = derived.filter((i) => i.wish && !i.owned).length;
 
-  function applyLocal(id: string, change: Partial<Pick<Item, "owned" | "qty" | "note" | "wish">>) {
+  function applyLocal(id: string, change: Partial<Pick<Item, "owned" | "qty" | "note" | "wish" | "stoppers">>) {
     setItems((cur) =>
       cur.map((i) => {
         if (i.id !== id) return i;
@@ -132,7 +132,7 @@ export default function Inventory({ areaKey, initial }: { areaKey: string; initi
     );
   }
 
-  async function patch(id: string, change: Partial<Pick<Item, "owned" | "qty" | "note" | "wish">>) {
+  async function patch(id: string, change: Partial<Pick<Item, "owned" | "qty" | "note" | "wish" | "stoppers">>) {
     const before = items;
     applyLocal(id, change);
     setError("");
@@ -411,6 +411,11 @@ function Card({ item, emoji, onToggle, onWish, onOpen }: { item: Derived; emoji:
       </div>
       <button className="flex flex-1 flex-col gap-1 border-none bg-transparent p-2.5 text-left" onClick={onOpen}>
         <span className="line-clamp-2 text-[13.5px] font-semibold leading-snug">{item.name}</span>
+        {item.stoppers?.includes("1") && (
+          <span className="font-mono text-[12px] font-bold tracking-[0.18em] text-[var(--good)]" title="Blanton's stoppers you have">
+            {[..."BLANTONS"].map((l, i) => (item.stoppers![i] === "1" ? l : "·")).join("")}
+          </span>
+        )}
         <span className="mt-auto flex items-center gap-1.5 text-[12px] text-[var(--muted)]">
           <span className="h-2 w-2 flex-none rounded-full" style={{ background: collectionColor(item.collection) }} />
           <span className="truncate">

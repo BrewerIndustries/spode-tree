@@ -12,7 +12,7 @@ type Props = {
   all: Derived[];
   onOpen: (id: string) => void;
   onClose: () => void;
-  onPatch: (change: Partial<Pick<Item, "owned" | "qty" | "note" | "wish">>) => void;
+  onPatch: (change: Partial<Pick<Item, "owned" | "qty" | "note" | "wish" | "stoppers">>) => void;
   onReplace: (item: Item) => void;
   onSaveComponents: (components: Component[]) => Promise<void>;
   onDelete?: () => void;
@@ -101,6 +101,7 @@ export default function ItemSheet({ item, area, all, onOpen, onClose, onPatch, o
                 {item.wish ? "♥ On my wishlist" : "♡ Add to wishlist"}
               </label>
             )}
+            {item.stoppers !== undefined && <Stoppers mask={item.stoppers} onChange={(stoppers) => onPatch({ stoppers })} />}
             {item.viaQty > 0 && (
               <p className="mt-2 text-sm text-[var(--good)]">
                 ✓ {item.viaQty} through sets you own{item.owned && ` · ${item.total} in all`}
@@ -304,6 +305,36 @@ function SetEditor({
         >
           {busy ? "Saving…" : "Save pieces"}
         </button>
+      </div>
+    </div>
+  );
+}
+
+// Blanton's stoppers: one horse-and-jockey stopper per bottle, each stamped with a
+// letter; the full set spells B-L-A-N-T-O-N-S.
+function Stoppers({ mask, onChange }: { mask: string; onChange: (mask: string) => void }) {
+  const have = [...mask].filter((c) => c === "1").length;
+  return (
+    <div className="mt-2.5 border-t border-[var(--line)] pt-2.5">
+      <p className="mb-1.5 text-sm font-semibold">
+        Stoppers <span className="font-normal text-[var(--muted)]">· {have === 8 ? "full set!" : `${have} of 8`}</span>
+      </p>
+      <div className="flex gap-1.5" role="group" aria-label="Blanton's stopper letters">
+        {[..."BLANTONS"].map((letter, i) => {
+          const on = mask[i] === "1";
+          return (
+            <button
+              key={i}
+              type="button"
+              aria-pressed={on}
+              aria-label={`Stopper ${i + 1}, letter ${letter}`}
+              className={`h-9 w-9 rounded-lg border text-sm font-bold transition-colors ${on ? "border-[var(--good)] bg-[var(--good)] text-white" : "border-[var(--line)] bg-[var(--card)] text-[var(--muted)]"}`}
+              onClick={() => onChange(mask.slice(0, i) + (on ? "0" : "1") + mask.slice(i + 1))}
+            >
+              {letter}
+            </button>
+          );
+        })}
       </div>
     </div>
   );

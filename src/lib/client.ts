@@ -10,7 +10,7 @@ async function parse<T>(res: Response): Promise<T> {
   return data as T;
 }
 
-export async function patchItem(id: string, change: Partial<Pick<Item, "owned" | "qty" | "note" | "wish">>): Promise<Item> {
+export async function patchItem(id: string, change: Partial<Pick<Item, "owned" | "qty" | "note" | "wish" | "stoppers">>): Promise<Item> {
   const res = await fetch(`/api/items/${encodeURIComponent(id)}`, {
     method: "PATCH",
     headers: { "Content-Type": "application/json" },

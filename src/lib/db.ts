@@ -59,6 +59,12 @@ function init(): Database.Database {
       item_id TEXT PRIMARY KEY,
       addedAt TEXT NOT NULL
     );
+    -- Blanton's horse-and-jockey stoppers: which of the eight letters
+    -- (B-L-A-N-T-O-N-S) the owner has, as an 8-character 0/1 mask.
+    CREATE TABLE IF NOT EXISTS stoppers (
+      item_id TEXT PRIMARY KEY,
+      letters TEXT NOT NULL
+    );
     -- A photo the owner picked for a catalog entry, replacing the shipped one.
     CREATE TABLE IF NOT EXISTS image_overrides (
       item_id TEXT PRIMARY KEY,
@@ -113,6 +119,7 @@ type State = {
   owned: Map<string, number>;
   notes: Map<string, string>;
   wish: Set<string>;
+  stoppers: Map<string, string>;
   overrides: Map<string, string>;
   meta: Map<string, Meta>;
   comps: Map<string, Component[]>;
@@ -131,13 +138,19 @@ function state(db: Database.Database, ids?: string[]): State {
     owned: new Map((db.prepare(`SELECT item_id, qty FROM owned${where}`).all(...args) as { item_id: string; qty: number }[]).map((r) => [r.item_id, r.qty])),
     notes: new Map((db.prepare(`SELECT item_id, note FROM item_notes${where}`).all(...args) as { item_id: string; note: string }[]).map((r) => [r.item_id, r.note])),
     wish: new Set((db.prepare(`SELECT item_id FROM wishlist${where}`).all(...args) as { item_id: string }[]).map((r) => r.item_id)),
+    stoppers: new Map((db.prepare(`SELECT item_id, letters FROM stoppers${where}`).all(...args) as { item_id: string; letters: string }[]).map((r) => [r.item_id, r.letters])),
     overrides: new Map((db.prepare(`SELECT item_id, image FROM image_overrides${where}`).all(...args) as { item_id: string; image: string }[]).map((r) => [r.item_id, r.image])),
     meta: ids ? new Map(ids.flatMap((id) => { const m = getMeta(id); return m ? [[id, m] as [string, Meta]] : []; })) : allMeta(),
     comps,
   };
 }
 
-type Base = Omit<Item, "owned" | "qty" | "note" | "components" | "wish">;
+type Base = Omit<Item, "owned" | "qty" | "note" | "components" | "wish" | "stoppers">;
+
+// Blanton's bottles carry one of eight lettered stoppers; collectors chase the set.
+export const STOPPER_LETTERS = "BLANTONS";
+export const hasStoppers = (b: { area: string; collection: string; name: string }) =>
+  b.area.startsWith("buffalo-trace") || b.area === "bourbon-other" ? /blanton/i.test(b.collection + " " + b.name) : false;
 
 function merge(s: State, base: Base): Item {
   return {
@@ -148,6 +161,7 @@ function merge(s: State, base: Base): Item {
     qty: s.owned.get(base.id) ?? 0,
     note: s.notes.get(base.id) ?? "",
     wish: s.wish.has(base.id),
+    stoppers: hasStoppers(base) ? (s.stoppers.get(base.id) ?? "00000000") : undefined,
   };
 }
 
@@ -248,6 +262,12 @@ export function setWish(id: string, wish: boolean) {
   const db = getDb();
   if (wish) db.prepare("INSERT OR IGNORE INTO wishlist (item_id, addedAt) VALUES (?, ?)").run(id, new Date().toISOString());
   else db.prepare("DELETE FROM wishlist WHERE item_id = ?").run(id);
+}
+
+export function setStoppers(id: string, letters: string) {
+  const db = getDb();
+  if (!/[1]/.test(letters)) db.prepare("DELETE FROM stoppers WHERE item_id = ?").run(id);
+  else db.prepare("INSERT INTO stoppers (item_id, letters) VALUES (?, ?) ON CONFLICT(item_id) DO UPDATE SET letters = excluded.letters").run(id, letters);
 }
 
 export function setNote(id: string, note: string) {

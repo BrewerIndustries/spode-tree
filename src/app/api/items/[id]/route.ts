@@ -1,12 +1,12 @@
 import { NextRequest } from "next/server";
-import { deleteCustom, getItem, itemExists, setNote, setOwned, setWish } from "@/lib/db";
+import { deleteCustom, getItem, itemExists, setNote, setOwned, setStoppers, setWish } from "@/lib/db";
 import { removeStored } from "@/lib/images";
 import { bad, body, json, notFound, type Ctx } from "@/lib/http";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
-// { owned?: boolean, qty?: number, note?: string, wish?: boolean }
+// { owned?: boolean, qty?: number, note?: string, wish?: boolean, stoppers?: "01001000" }
 export async function PATCH(req: NextRequest, { params }: Ctx) {
   const { id } = await params;
   if (!itemExists(id)) return notFound();
@@ -22,6 +22,11 @@ export async function PATCH(req: NextRequest, { params }: Ctx) {
   if (b.wish !== undefined) {
     if (typeof b.wish !== "boolean") return bad("wish must be true or false");
     setWish(id, b.wish);
+  }
+  if (b.stoppers !== undefined) {
+    if (typeof b.stoppers !== "string" || !/^[01]{8}$/.test(b.stoppers)) return bad("stoppers must be 8 characters of 0 and 1");
+    if (getItem(id)?.stoppers === undefined) return bad("only Blanton's bottles have stoppers");
+    setStoppers(id, b.stoppers);
   }
   if (b.note !== undefined) {
     if (typeof b.note !== "string") return bad("note must be text");

@@ -17,6 +17,7 @@ export type Item = {
   qty: number;
   note: string; // the owner's own note (condition, where bought…)
   wish: boolean; // on the wishlist
+  stoppers?: string; // Blanton's only: which B-L-A-N-T-O-N-S stoppers are owned, 8-char 0/1 mask
 };
 
 export type Component = { id: string; qty: number };
