@@ -4,8 +4,10 @@
 catalog/bourbon.json is hand-curated (sources in its "_sources"): one row per
 expression, { area, brand, name, style, notes, status }. Ids are "bt-"/"pen-" +
 a slug of brand + name, so keep names stable (rename = lost checkmark).
-Photos aren't shipped: the app finds one by image search the first time an
-entry is shown, and "Change photo" in the app replaces a bad pick.
+"image_url" is a bottle photo, from the distillery's own site where it has one
+(cms.buffalotracedistillery.com, shop.penelopebourbon.com), else a retailer's
+product shot. The app downloads it once into data/covers; entries without one
+fall back to an image search, and "Change photo" in the app replaces a bad pick.
 
     python3 scripts/build-bourbon.py
 """
@@ -38,6 +40,7 @@ def main():
             "type": r["style"],
             "status": r.get("status", "current"),
             "notes": r.get("notes") or None,
+            "image_url": r.get("image_url") or None,
         })
     for area, rows in out.items():
         ids = [r["id"] for r in rows]

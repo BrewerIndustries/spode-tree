@@ -1,7 +1,7 @@
 import Database from "better-sqlite3";
 import { mkdirSync } from "fs";
 import { dirname, join } from "path";
-import { randomUUID } from "crypto";
+import { createHash, randomUUID } from "crypto";
 import { areaByKey, itemAreas } from "./areas";
 import { catalogEntry, catalogFor } from "./catalog";
 import { allMeta, getMeta, type Meta } from "./enrich";
@@ -111,7 +111,11 @@ type CustomRow = { id: string; name: string; collection: string; type: string; i
 function catalogImage(e: CatalogEntry, area: string, override?: string): string | null {
   if (override) return override;
   if (e.image) return e.image;
-  if (e.image_file || e.image_url || e.source_url || areaByKey(area)?.autoImage) return `/api/cover/${encodeURIComponent(e.id)}`;
+  if (e.image_file || e.image_url || e.source_url || areaByKey(area)?.autoImage) {
+    // ?v= changes with the photo URL so browsers drop a cached older pick.
+    const v = e.image_url ? `?v=${createHash("sha1").update(e.image_url).digest("hex").slice(0, 8)}` : "";
+    return `/api/cover/${encodeURIComponent(e.id)}${v}`;
+  }
   return null;
 }
 

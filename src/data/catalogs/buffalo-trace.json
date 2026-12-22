@@ -5,7 +5,8 @@
   "collection": "Buffalo Trace",
   "type": "Bourbon",
   "status": "current",
-  "notes": "90 proof \u00b7 NAS (about 8 years) \u00b7 Mash Bill #1 (low rye)"
+  "notes": "90 proof \u00b7 NAS (about 8 years) \u00b7 Mash Bill #1 (low rye)",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/BUFFALO_TRACE_BOTTLE-e1765117225509.png"
  },
  {
   "id": "bt-buffalo-trace-single-barrel-select",
@@ -13,7 +14,8 @@
   "collection": "Buffalo Trace",
   "type": "Bourbon",
   "status": "current",
-  "notes": "Store-pick single barrels \u00b7 90 proof \u00b7 Mash Bill #1"
+  "notes": "Store-pick single barrels \u00b7 90 proof \u00b7 Mash Bill #1",
+  "image_url": "https://secretbottleshop.co.uk/cdn/shop/files/8bbd13a6-6353-49d5-872c-e6511d33e117.jpg?v=1749136373"
  },
  {
   "id": "bt-buffalo-trace-kosher-wheat-recipe",
@@ -21,7 +23,8 @@
   "collection": "Buffalo Trace",
   "type": "Bourbon",
   "status": "current",
-  "notes": "Wheated bourbon \u00b7 94 proof \u00b7 ~7 years \u00b7 cRc kosher"
+  "notes": "Wheated bourbon \u00b7 94 proof \u00b7 ~7 years \u00b7 cRc kosher",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/KOSHER_WHEAT_BOTTLE.png"
  },
  {
   "id": "bt-buffalo-trace-kosher-rye-recipe",
@@ -29,7 +32,8 @@
   "collection": "Buffalo Trace",
   "type": "Bourbon",
   "status": "current",
-  "notes": "Bourbon (rye recipe) \u00b7 94 proof \u00b7 ~7 years \u00b7 cRc kosher"
+  "notes": "Bourbon (rye recipe) \u00b7 94 proof \u00b7 ~7 years \u00b7 cRc kosher",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/KOSHER_RYE_BOTTLE.png"
  },
  {
   "id": "bt-buffalo-trace-bourbon-cream",
@@ -37,7 +41,8 @@
   "collection": "Buffalo Trace",
   "type": "Bourbon",
   "status": "current",
-  "notes": "Bourbon cream liqueur \u00b7 30 proof"
+  "notes": "Bourbon cream liqueur \u00b7 30 proof",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/BOURBON_CREAM_BOTTLE_NEW.png"
  },
  {
   "id": "bt-buffalo-trace-experimental-collection",
@@ -45,7 +50,8 @@
   "collection": "Buffalo Trace",
   "type": "Bourbon",
   "status": "current",
-  "notes": "375 ml one-off experiments (grains, oak, entry proof, warehouses) \u00b7 note the release in My notes"
+  "notes": "375 ml one-off experiments (grains, oak, entry proof, warehouses) \u00b7 note the release in My notes",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/EXPERIMENTAL_COLLECTION_1997_-DOUBLE_BARRELED_BOTTLED.png"
  },
  {
   "id": "bt-buffalo-trace-single-oak-project",
@@ -53,7 +59,8 @@
   "collection": "Buffalo Trace",
   "type": "Bourbon",
   "status": "discontinued",
-  "notes": "2011\u20132014 \u00b7 192 single-barrel 375 ml bottles \u00b7 note the barrel number in My notes"
+  "notes": "2011\u20132014 \u00b7 192 single-barrel 375 ml bottles \u00b7 note the barrel number in My notes",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/SINGLE_OAK_PROJECT_192_BOTTLE.png"
  },
  {
   "id": "bt-buffalo-trace-o-f-c-vintage",
@@ -61,7 +68,8 @@
   "collection": "Buffalo Trace",
   "type": "Bourbon",
   "status": "current",
-  "notes": "Vintage-dated Old Fire Copper bourbon in crystal decanter \u00b7 note the vintage year in My notes"
+  "notes": "Vintage-dated Old Fire Copper bourbon in crystal decanter \u00b7 note the vintage year in My notes",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/OFC_1995_BOTTLE.png"
  },
  {
   "id": "bt-buffalo-trace-kosher-straight-rye",
@@ -69,7 +77,8 @@
   "collection": "Buffalo Trace",
   "type": "Rye",
   "status": "current",
-  "notes": "Rye \u00b7 94 proof \u00b7 ~7 years \u00b7 cRc kosher"
+  "notes": "Rye \u00b7 94 proof \u00b7 ~7 years \u00b7 cRc kosher",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/KOSHER_STRAIGHT_RYE_BOTTLE.png"
  },
  {
   "id": "bt-buffalo-trace-white-dog-mash-1",
@@ -77,7 +86,8 @@
   "collection": "Buffalo Trace",
   "type": "White Dog",
   "status": "current",
-  "notes": "Unaged new-make \u00b7 125 proof"
+  "notes": "Unaged new-make \u00b7 125 proof",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/WHITE_DOG_MASH_1_BOTTLE.png"
  },
  {
   "id": "bt-buffalo-trace-white-dog-wheated-mash",
@@ -85,7 +95,8 @@
   "collection": "Buffalo Trace",
   "type": "White Dog",
   "status": "current",
-  "notes": "Unaged new-make \u00b7 125 proof"
+  "notes": "Unaged new-make \u00b7 125 proof",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/WHITE_DOG_WHEATED_MASH_BOTTLE.png"
  },
  {
   "id": "bt-buffalo-trace-white-dog-rye-mash",
@@ -93,7 +104,8 @@
   "collection": "Buffalo Trace",
   "type": "White Dog",
   "status": "current",
-  "notes": "Unaged new-make \u00b7 125 proof"
+  "notes": "Unaged new-make \u00b7 125 proof",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/WHITE_DOG_RYE_MASH_BOTTLE.png"
  },
  {
   "id": "bt-eagle-rare-10-year",
@@ -101,7 +113,8 @@
   "collection": "Eagle Rare",
   "type": "Bourbon",
   "status": "current",
-  "notes": "90 proof \u00b7 single barrel \u00b7 Mash Bill #1"
+  "notes": "90 proof \u00b7 single barrel \u00b7 Mash Bill #1",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/EAGLE_-RARE_10_BOTTLE.png"
  },
  {
   "id": "bt-eagle-rare-10-year-single-barrel-select",
@@ -109,7 +122,8 @@
   "collection": "Eagle Rare",
   "type": "Bourbon",
   "status": "current",
-  "notes": "Store pick \u00b7 90 proof"
+  "notes": "Store pick \u00b7 90 proof",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/EAGLE_-RARE_10_BOTTLE.png"
  },
  {
   "id": "bt-eagle-rare-12-year",
@@ -117,7 +131,8 @@
   "collection": "Eagle Rare",
   "type": "Bourbon",
   "status": "discontinued",
-  "notes": "Export / special release \u00b7 90 proof"
+  "notes": "Export / special release \u00b7 90 proof",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/EAGLE_RARE_12_BOTTLE.png"
  },
  {
   "id": "bt-eagle-rare-17-year",
@@ -125,7 +140,8 @@
   "collection": "Eagle Rare",
   "type": "Bourbon",
   "status": "current",
-  "notes": "Buffalo Trace Antique Collection \u00b7 101 proof \u00b7 annual"
+  "notes": "Buffalo Trace Antique Collection \u00b7 101 proof \u00b7 annual",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/EAGLE_RARE_17_BOTTLE.png"
  },
  {
   "id": "bt-eagle-rare-25-year",
@@ -133,7 +149,8 @@
   "collection": "Eagle Rare",
   "type": "Bourbon",
   "status": "current",
-  "notes": "101 proof \u00b7 crystal decanter \u00b7 first released 2023"
+  "notes": "101 proof \u00b7 crystal decanter \u00b7 first released 2023",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/EAGLE_RARE_25_BOTTLE.png"
  },
  {
   "id": "bt-eagle-rare-double-eagle-very-rare-20-year",
@@ -141,7 +158,8 @@
   "collection": "Eagle Rare",
   "type": "Bourbon",
   "status": "current",
-  "notes": "90 proof \u00b7 hand-blown crystal decanter"
+  "notes": "90 proof \u00b7 hand-blown crystal decanter",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/DOUBLE_EAGLE_VERY_RARE_BOTTLE.png"
  },
  {
   "id": "bt-eagle-rare-101",
@@ -149,7 +167,17 @@
   "collection": "Eagle Rare",
   "type": "Bourbon",
   "status": "discontinued",
-  "notes": "Older 101-proof Eagle Rare (Seagram era)"
+  "notes": "Older 101-proof Eagle Rare (Seagram era)",
+  "image_url": "https://fineliquors.com/cdn/shop/files/EagleRare101F.jpg?v=1682536654"
+ },
+ {
+  "id": "bt-eagle-rare-30-year",
+  "name": "Eagle Rare 30 Year",
+  "collection": "Eagle Rare",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "Oldest Eagle Rare release \u00b7 2026",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2026/04/EAGLE-RARE-30-BOTTLE.png"
  },
  {
   "id": "bt-blantons-original-single-barrel",
@@ -157,7 +185,8 @@
   "collection": "Blanton's",
   "type": "Bourbon",
   "status": "current",
-  "notes": "93 proof \u00b7 Mash Bill #2 (high rye) \u00b7 Warehouse H \u00b7 collect the 8 stopper letters"
+  "notes": "93 proof \u00b7 Mash Bill #2 (high rye) \u00b7 Warehouse H \u00b7 collect the 8 stopper letters",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/BLANTONS_ORIGINAL_SINGLE_BARREL_BOTTLE.png"
  },
  {
   "id": "bt-blantons-gold-edition",
@@ -165,7 +194,8 @@
   "collection": "Blanton's",
   "type": "Bourbon",
   "status": "current",
-  "notes": "103 proof \u00b7 single barrel \u00b7 mostly export"
+  "notes": "103 proof \u00b7 single barrel \u00b7 mostly export",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/BLANTONS_-GOLD_EDITION_BOTTLE.png"
  },
  {
   "id": "bt-blantons-straight-from-the-barrel",
@@ -173,7 +203,8 @@
   "collection": "Blanton's",
   "type": "Bourbon",
   "status": "current",
-  "notes": "Barrel proof, uncut & unfiltered \u00b7 mostly export"
+  "notes": "Barrel proof, uncut & unfiltered \u00b7 mostly export",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/BLANTONS_STRAIGHT_FROM_THE_BARREL_BOTTLE.png"
  },
  {
   "id": "bt-blantons-special-reserve",
@@ -181,7 +212,8 @@
   "collection": "Blanton's",
   "type": "Bourbon",
   "status": "current",
-  "notes": "80 proof \u00b7 green label \u00b7 export"
+  "notes": "80 proof \u00b7 green label \u00b7 export",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/BLANTONS_-SPECIAL_RESERVE_BOTTLE.png"
  },
  {
   "id": "bt-blantons-black",
@@ -189,7 +221,8 @@
   "collection": "Blanton's",
   "type": "Bourbon",
   "status": "current",
-  "notes": "80 proof \u00b7 Japan export"
+  "notes": "80 proof \u00b7 Japan export",
+  "image_url": "https://www.thebarreltap.com/cdn/shop/files/Blanton_s_Black_Label_Single_Barrel_Bourbon_Whiskey_750mL.png?v=1777998289&width=1080"
  },
  {
   "id": "bt-blantons-red",
@@ -197,7 +230,8 @@
   "collection": "Blanton's",
   "type": "Bourbon",
   "status": "current",
-  "notes": "Takara Red \u00b7 Japan export"
+  "notes": "Takara Red \u00b7 Japan export",
+  "image_url": "https://elcerritoliquor.com/cdn/shop/files/Blanton_s_Takara_Red_Single_Barrel_Kentucky_Straight_Bourbon_Whiskey_750ml.png?v=1768804236"
  },
  {
   "id": "bt-blantons-silver-edition",
@@ -205,7 +239,8 @@
   "collection": "Blanton's",
   "type": "Bourbon",
   "status": "discontinued",
-  "notes": "98 proof \u00b7 duty-free"
+  "notes": "98 proof \u00b7 duty-free",
+  "image_url": "https://cdn.caskers.com/catalog/product/cache/ce56bc73870585a38310c58e499d2fd4/b/l/blanton_s-silver-edition-single-barrel-kentucky-straight-bourbon-whiskey-1.jpg"
  },
  {
   "id": "bt-w-l-weller-special-reserve",
@@ -213,7 +248,8 @@
   "collection": "W.L. Weller",
   "type": "Wheated Bourbon",
   "status": "current",
-  "notes": "90 proof \u00b7 wheated \u00b7 the 'green label'"
+  "notes": "90 proof \u00b7 wheated \u00b7 the 'green label'",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/WELLER_SPECIAL_RESERVE_BOTTLE.png"
  },
  {
   "id": "bt-w-l-weller-antique-107",
@@ -221,7 +257,8 @@
   "collection": "W.L. Weller",
   "type": "Wheated Bourbon",
   "status": "current",
-  "notes": "107 proof \u00b7 wheated"
+  "notes": "107 proof \u00b7 wheated",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/WELLER_ANTIQUE_BOTTLE.png"
  },
  {
   "id": "bt-w-l-weller-12-year",
@@ -229,7 +266,8 @@
   "collection": "W.L. Weller",
   "type": "Wheated Bourbon",
   "status": "current",
-  "notes": "90 proof \u00b7 wheated \u00b7 12 years"
+  "notes": "90 proof \u00b7 wheated \u00b7 12 years",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/WELLER_12_BOTTLE.png"
  },
  {
   "id": "bt-w-l-weller-full-proof",
@@ -237,7 +275,8 @@
   "collection": "W.L. Weller",
   "type": "Wheated Bourbon",
   "status": "current",
-  "notes": "114 proof \u00b7 non-chill filtered \u00b7 barrel-entry proof"
+  "notes": "114 proof \u00b7 non-chill filtered \u00b7 barrel-entry proof",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/WELLER_FULL_PROOF_BOTTLE.png"
  },
  {
   "id": "bt-w-l-weller-single-barrel",
@@ -245,7 +284,8 @@
   "collection": "W.L. Weller",
   "type": "Wheated Bourbon",
   "status": "current",
-  "notes": "97 proof \u00b7 single barrel \u00b7 introduced 2020"
+  "notes": "97 proof \u00b7 single barrel \u00b7 introduced 2020",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/WELLER_SINGLE_BARREL_BOTTLE.png"
  },
  {
   "id": "bt-w-l-weller-c-y-p-b",
@@ -253,7 +293,8 @@
   "collection": "W.L. Weller",
   "type": "Wheated Bourbon",
   "status": "current",
-  "notes": "Craft Your Perfect Bourbon \u00b7 95 proof \u00b7 fan-designed recipe"
+  "notes": "Craft Your Perfect Bourbon \u00b7 95 proof \u00b7 fan-designed recipe",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/WELLER_CYPB_BOTTLE.png"
  },
  {
   "id": "bt-w-l-weller-millennium",
@@ -261,7 +302,8 @@
   "collection": "W.L. Weller",
   "type": "Wheated Bourbon",
   "status": "current",
-  "notes": "Blend of 18\u201323+ year wheated bourbons \u00b7 2023"
+  "notes": "Blend of 18\u201323+ year wheated bourbons \u00b7 2023",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/WELLER_MILLENNIUM_BOTTLE.png"
  },
  {
   "id": "bt-w-l-weller-aged-7-years",
@@ -269,7 +311,8 @@
   "collection": "W.L. Weller",
   "type": "Wheated Bourbon",
   "status": "discontinued",
-  "notes": "Older 7-year label \u00b7 90 proof"
+  "notes": "Older 7-year label \u00b7 90 proof",
+  "image_url": "https://flaskfinewines.com/cdn/shop/products/815d5074cf601624100b488c96543096.jpg?v=1659747736&width=1080"
  },
  {
   "id": "bt-w-l-weller-william-larue-weller",
@@ -277,7 +320,8 @@
   "collection": "W.L. Weller",
   "type": "Wheated Bourbon",
   "status": "current",
-  "notes": "Buffalo Trace Antique Collection \u00b7 barrel proof (usually 120s) \u00b7 12+ years"
+  "notes": "Buffalo Trace Antique Collection \u00b7 barrel proof (usually 120s) \u00b7 12+ years",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/WILLIAM_LARUE_WELLER_BOTTLE.png"
  },
  {
   "id": "bt-daniel-weller-emmer-wheat-recipe",
@@ -285,7 +329,8 @@
   "collection": "Daniel Weller",
   "type": "Wheated Bourbon",
   "status": "current",
-  "notes": "Ancient emmer-wheat recipe \u00b7 2023 \u00b7 ultra-limited"
+  "notes": "Ancient emmer-wheat recipe \u00b7 2023 \u00b7 ultra-limited",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/DANIEL_WELLER_BOTTLE.png"
  },
  {
   "id": "bt-daniel-weller-wheated-bourbon-later-releases",
@@ -293,7 +338,8 @@
   "collection": "Daniel Weller",
   "type": "Wheated Bourbon",
   "status": "current",
-  "notes": "Later Daniel Weller releases \u00b7 note the batch/year in My notes"
+  "notes": "Later Daniel Weller releases \u00b7 note the batch/year in My notes",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/DANIEL_WELLER_BOTTLE.png"
  },
  {
   "id": "bt-van-winkle-old-rip-van-winkle-10-year",
@@ -301,7 +347,8 @@
   "collection": "Van Winkle",
   "type": "Wheated Bourbon",
   "status": "current",
-  "notes": "107 proof \u00b7 wheated \u00b7 annual allocation"
+  "notes": "107 proof \u00b7 wheated \u00b7 annual allocation",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/OLD_-RIP_VAN_WINKLE_10_B0TTLE.png"
  },
  {
   "id": "bt-van-winkle-van-winkle-special-reserve-12-year-lot-b",
@@ -309,7 +356,8 @@
   "collection": "Van Winkle",
   "type": "Wheated Bourbon",
   "status": "current",
-  "notes": "90.4 proof \u00b7 wheated \u00b7 annual allocation"
+  "notes": "90.4 proof \u00b7 wheated \u00b7 annual allocation",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/VAN_WINKLE_SPECIAL_RESERVE_12_BOTTLE.png"
  },
  {
   "id": "bt-van-winkle-pappy-van-winkles-family-reserve-15-year",
@@ -317,7 +365,8 @@
   "collection": "Van Winkle",
   "type": "Wheated Bourbon",
   "status": "current",
-  "notes": "107 proof \u00b7 wheated"
+  "notes": "107 proof \u00b7 wheated",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/PAPPY_VAN_WINKLE_15_BOTTLE.png"
  },
  {
   "id": "bt-van-winkle-pappy-van-winkles-family-reserve-20-year",
@@ -325,7 +374,8 @@
   "collection": "Van Winkle",
   "type": "Wheated Bourbon",
   "status": "current",
-  "notes": "90.4 proof \u00b7 wheated"
+  "notes": "90.4 proof \u00b7 wheated",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/PAPPY_VAN_WINKLE_20_BOTTLE.png"
  },
  {
   "id": "bt-van-winkle-pappy-van-winkles-family-reserve-23-year",
@@ -333,7 +383,8 @@
   "collection": "Van Winkle",
   "type": "Wheated Bourbon",
   "status": "current",
-  "notes": "95.6 proof \u00b7 wheated"
+  "notes": "95.6 proof \u00b7 wheated",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/PAPPY_VAN_WINKLE_23_BOTTLE.png"
  },
  {
   "id": "bt-van-winkle-old-rip-van-winkle-25-year",
@@ -341,7 +392,8 @@
   "collection": "Van Winkle",
   "type": "Wheated Bourbon",
   "status": "discontinued",
-  "notes": "Decanter \u00b7 2017 one-time release"
+  "notes": "Decanter \u00b7 2017 one-time release",
+  "image_url": "https://flaviar.com/cdn/shop/files/old-rip-van-winkle-25-year-old.jpg?v=1761258948&width=1946"
  },
  {
   "id": "bt-van-winkle-van-winkle-family-reserve-rye-13-year",
@@ -349,7 +401,8 @@
   "collection": "Van Winkle",
   "type": "Rye",
   "status": "current",
-  "notes": "95.6 proof \u00b7 annual allocation"
+  "notes": "95.6 proof \u00b7 annual allocation",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/VAN_WINKLE_FAMILY_RESERVE_RYE_13_BOTTLE.png"
  },
  {
   "id": "bt-colonel-e-h-taylor-jr-small-batch",
@@ -357,7 +410,8 @@
   "collection": "Colonel E.H. Taylor, Jr.",
   "type": "Bottled in Bond",
   "status": "current",
-  "notes": "Bottled-in-bond \u00b7 100 proof"
+  "notes": "Bottled-in-bond \u00b7 100 proof",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/E.H.TAYLOR_SMALL_BATCH_BOTTLE.png"
  },
  {
   "id": "bt-colonel-e-h-taylor-jr-single-barrel",
@@ -365,7 +419,8 @@
   "collection": "Colonel E.H. Taylor, Jr.",
   "type": "Bottled in Bond",
   "status": "current",
-  "notes": "Bottled-in-bond \u00b7 100 proof"
+  "notes": "Bottled-in-bond \u00b7 100 proof",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/E.H.TAYLOR_SINGLE_BARREL_BOTTLE.png"
  },
  {
   "id": "bt-colonel-e-h-taylor-jr-barrel-proof",
@@ -373,7 +428,8 @@
   "collection": "Colonel E.H. Taylor, Jr.",
   "type": "Bottled in Bond",
   "status": "current",
-  "notes": "Uncut, unfiltered \u00b7 batch proofs ~120\u2013130"
+  "notes": "Uncut, unfiltered \u00b7 batch proofs ~120\u2013130",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/E.H.TAYLOR_-BARREL_PROOF_BOTTLE.png"
  },
  {
   "id": "bt-colonel-e-h-taylor-jr-straight-rye",
@@ -381,7 +437,8 @@
   "collection": "Colonel E.H. Taylor, Jr.",
   "type": "Rye",
   "status": "current",
-  "notes": "Bottled-in-bond rye \u00b7 100 proof \u00b7 rye & malted barley, no corn"
+  "notes": "Bottled-in-bond rye \u00b7 100 proof \u00b7 rye & malted barley, no corn",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/E.H.TAYLOR_STRAIGHT_RYE_BOTTLE.png"
  },
  {
   "id": "bt-colonel-e-h-taylor-jr-barrel-proof-rye",
@@ -389,7 +446,8 @@
   "collection": "Colonel E.H. Taylor, Jr.",
   "type": "Rye",
   "status": "current",
-  "notes": "Uncut rye \u00b7 ~129 proof"
+  "notes": "Uncut rye \u00b7 ~129 proof",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/E.H.TAYLOR_BARREL_PROOF_RYE_BOTTLE.png"
  },
  {
   "id": "bt-colonel-e-h-taylor-jr-four-grain",
@@ -397,7 +455,8 @@
   "collection": "Colonel E.H. Taylor, Jr.",
   "type": "Bottled in Bond",
   "status": "current",
-  "notes": "Bottled-in-bond \u00b7 corn, rye, wheat, malted barley \u00b7 limited"
+  "notes": "Bottled-in-bond \u00b7 corn, rye, wheat, malted barley \u00b7 limited",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/E.H.TAYLOR_FOUR_GRAIN_BOTTLE.png"
  },
  {
   "id": "bt-colonel-e-h-taylor-jr-seasoned-wood",
@@ -405,7 +464,8 @@
   "collection": "Colonel E.H. Taylor, Jr.",
   "type": "Bottled in Bond",
   "status": "current",
-  "notes": "Bottled-in-bond \u00b7 experimental barrel seasoning \u00b7 limited"
+  "notes": "Bottled-in-bond \u00b7 experimental barrel seasoning \u00b7 limited",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/E.H.TAYLOR_SEASONED_WOOD_BOTTLE.png"
  },
  {
   "id": "bt-colonel-e-h-taylor-jr-cured-oak",
@@ -413,7 +473,8 @@
   "collection": "Colonel E.H. Taylor, Jr.",
   "type": "Bottled in Bond",
   "status": "discontinued",
-  "notes": "Bottled-in-bond \u00b7 2016 \u00b7 limited"
+  "notes": "Bottled-in-bond \u00b7 2016 \u00b7 limited",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/E.H.TAYLOR_CURED_OAK_BOTTLE.png"
  },
  {
   "id": "bt-colonel-e-h-taylor-jr-old-fashioned-sour-mash",
@@ -421,7 +482,8 @@
   "collection": "Colonel E.H. Taylor, Jr.",
   "type": "Bottled in Bond",
   "status": "discontinued",
-  "notes": "Bottled-in-bond \u00b7 2011 \u00b7 limited"
+  "notes": "Bottled-in-bond \u00b7 2011 \u00b7 limited",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/E.H.TAYLOR_OLD_FASHIONED_SOUR_MASH_BOTTLE.png"
  },
  {
   "id": "bt-colonel-e-h-taylor-jr-warehouse-c-tornado-surviving",
@@ -429,7 +491,8 @@
   "collection": "Colonel E.H. Taylor, Jr.",
   "type": "Bottled in Bond",
   "status": "discontinued",
-  "notes": "Bottled-in-bond \u00b7 2011 \u00b7 barrels that survived the 2006 tornado"
+  "notes": "Bottled-in-bond \u00b7 2011 \u00b7 barrels that survived the 2006 tornado",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/E.H.TAYLOR_WAREHOUSE_C_TORNADO_SURVIVING_BOTTLE.png"
  },
  {
   "id": "bt-colonel-e-h-taylor-jr-amaranth-grain-of-the-gods",
@@ -437,7 +500,8 @@
   "collection": "Colonel E.H. Taylor, Jr.",
   "type": "Bottled in Bond",
   "status": "current",
-  "notes": "Bottled-in-bond \u00b7 amaranth in the mash \u00b7 2021"
+  "notes": "Bottled-in-bond \u00b7 amaranth in the mash \u00b7 2021",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/E.H.TAYLOR_AMARANTH_BOTTLE.png"
  },
  {
   "id": "bt-colonel-e-h-taylor-jr-18-year-marriage",
@@ -445,7 +509,26 @@
   "collection": "Colonel E.H. Taylor, Jr.",
   "type": "Bottled in Bond",
   "status": "current",
-  "notes": "Bottled-in-bond \u00b7 18-year blend \u00b7 2021"
+  "notes": "Bottled-in-bond \u00b7 18-year blend \u00b7 2021",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/E.H.TAYLOR_18YEAR_MARRIAGE_BOTTLE.png"
+ },
+ {
+  "id": "bt-colonel-e-h-taylor-jr-distillers-council",
+  "name": "Colonel E.H. Taylor, Jr. Distillers Council",
+  "collection": "Colonel E.H. Taylor, Jr.",
+  "type": "Bottled in Bond",
+  "status": "current",
+  "notes": "Limited release",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/E.H.TAYLOR_DISTILLERS_COUNCIL_BOTTLE.png"
+ },
+ {
+  "id": "bt-colonel-e-h-taylor-jr-warehouse-c",
+  "name": "Colonel E.H. Taylor, Jr. Warehouse C",
+  "collection": "Colonel E.H. Taylor, Jr.",
+  "type": "Bottled in Bond",
+  "status": "current",
+  "notes": "Limited release",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/E.H.TAYLOR_WAREHOUSE_C_BOTTLE.png"
  },
  {
   "id": "bt-stagg-stagg-formerly-stagg-jr",
@@ -453,7 +536,8 @@
   "collection": "Stagg",
   "type": "Bourbon",
   "status": "current",
-  "notes": "Barrel proof, uncut & unfiltered \u00b7 batches (e.g. 23A) \u00b7 Mash Bill #1 \u00b7 note the batch in My notes"
+  "notes": "Barrel proof, uncut & unfiltered \u00b7 batches (e.g. 23A) \u00b7 Mash Bill #1 \u00b7 note the batch in My notes",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/STAGG_BOTTLE.png"
  },
  {
   "id": "bt-stagg-george-t-stagg",
@@ -461,7 +545,8 @@
   "collection": "Stagg",
   "type": "Bourbon",
   "status": "current",
-  "notes": "Buffalo Trace Antique Collection \u00b7 barrel proof (often 130\u2013140s) \u00b7 15+ years"
+  "notes": "Buffalo Trace Antique Collection \u00b7 barrel proof (often 130\u2013140s) \u00b7 15+ years",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/GEORGE_T_STAGG_BOTTLE.png"
  },
  {
   "id": "bt-sazerac-sazerac-rye",
@@ -469,7 +554,8 @@
   "collection": "Sazerac",
   "type": "Rye",
   "status": "current",
-  "notes": "90 proof \u00b7 ~6 years \u00b7 'Baby Saz'"
+  "notes": "90 proof \u00b7 ~6 years \u00b7 'Baby Saz'",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2026/03/Sazerac-Rye-90PF-750mL-New-Pack-Render.png"
  },
  {
   "id": "bt-sazerac-sazerac-rye-18-year",
@@ -477,7 +563,8 @@
   "collection": "Sazerac",
   "type": "Rye",
   "status": "current",
-  "notes": "Buffalo Trace Antique Collection \u00b7 90 proof"
+  "notes": "Buffalo Trace Antique Collection \u00b7 90 proof",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/SAZERAC_RYE_18_BOTTLE.png"
  },
  {
   "id": "bt-sazerac-thomas-h-handy-sazerac",
@@ -485,7 +572,26 @@
   "collection": "Sazerac",
   "type": "Rye",
   "status": "current",
-  "notes": "Buffalo Trace Antique Collection \u00b7 barrel proof rye \u00b7 ~6 years"
+  "notes": "Buffalo Trace Antique Collection \u00b7 barrel proof rye \u00b7 ~6 years",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/THOMAS_H_HANDY_SAZERAC_BOTTLE.png"
+ },
+ {
+  "id": "bt-sazerac-sazerac-rye-full-proof",
+  "name": "Sazerac Rye Full Proof",
+  "collection": "Sazerac",
+  "type": "Rye",
+  "status": "current",
+  "notes": "Limited release",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2026/03/Sazerac-Rye-Full-Proof.png"
+ },
+ {
+  "id": "bt-sazerac-sazerac-rye-100-proof",
+  "name": "Sazerac Rye 100 Proof",
+  "collection": "Sazerac",
+  "type": "Rye",
+  "status": "current",
+  "notes": "100 proof",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2026/03/Saz-Rye_100PF_1L_Label_front-scaled-e1772662199914.png"
  },
  {
   "id": "bt-elmer-t-lee-single-barrel",
@@ -493,7 +599,8 @@
   "collection": "Elmer T. Lee",
   "type": "Bourbon",
   "status": "current",
-  "notes": "90 proof \u00b7 Mash Bill #2"
+  "notes": "90 proof \u00b7 Mash Bill #2",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/ELMER_T_LEE_SINGLE_BARREL_BOTTLE.png"
  },
  {
   "id": "bt-elmer-t-lee-100-year-tribute",
@@ -501,7 +608,8 @@
   "collection": "Elmer T. Lee",
   "type": "Bourbon",
   "status": "discontinued",
-  "notes": "100 proof \u00b7 2019 one-time release"
+  "notes": "100 proof \u00b7 2019 one-time release",
+  "image_url": "https://kegnbottle.com/cdn/shop/files/elmer-t-lee-100-year-tribute-single-barrel-bourbon-750ml-keg-n-bottle-4073573.jpg?v=1775530927&width=1000"
  },
  {
   "id": "bt-rock-hill-farms-single-barrel",
@@ -509,7 +617,8 @@
   "collection": "Rock Hill Farms",
   "type": "Bourbon",
   "status": "current",
-  "notes": "100 proof \u00b7 Mash Bill #2"
+  "notes": "100 proof \u00b7 Mash Bill #2",
+  "image_url": "https://whiskeycaviar.com/cdn/shop/products/rhfarms_800x.jpg?v=1697132823"
  },
  {
   "id": "bt-hancocks-presidents-reserve-single-barrel",
@@ -517,7 +626,8 @@
   "collection": "Hancock's",
   "type": "Bourbon",
   "status": "current",
-  "notes": "88.9 proof \u00b7 Mash Bill #2"
+  "notes": "88.9 proof \u00b7 Mash Bill #2",
+  "image_url": "https://topshelfwineandspirits.com/cdn/shop/files/TSproductimagecopy_e4cc5d11-c6c2-499e-a1c1-31c77d75a525.png?v=1695496706&width=1500"
  },
  {
   "id": "bt-ancient-age-ancient-age",
@@ -525,7 +635,8 @@
   "collection": "Ancient Age",
   "type": "Bourbon",
   "status": "current",
-  "notes": "80 proof"
+  "notes": "80 proof",
+  "image_url": "https://images.gotoliquorstore.com/product/1000037128/ede714fd-4b19-44f9-8399-09acc1b85435_360_m.jpg"
  },
  {
   "id": "bt-ancient-age-ancient-age-90",
@@ -533,7 +644,8 @@
   "collection": "Ancient Age",
   "type": "Bourbon",
   "status": "current",
-  "notes": "90 proof"
+  "notes": "90 proof",
+  "image_url": "https://img.thewhiskyexchange.com/540/brbon_anc6.jpg"
  },
  {
   "id": "bt-ancient-age-10-star",
@@ -541,7 +653,8 @@
   "collection": "Ancient Age",
   "type": "Bourbon",
   "status": "current",
-  "notes": "90 proof"
+  "notes": "90 proof",
+  "image_url": "https://www.totalwine.com/dynamic/x1000,sq/images/96388175/96388175-1-fr.png"
  },
  {
   "id": "bt-ancient-age-ancient-ancient-age-10-year",
@@ -549,7 +662,8 @@
   "collection": "Ancient Age",
   "type": "Bourbon",
   "status": "current",
-  "notes": "86 proof \u00b7 'AAA 10' \u00b7 mostly Japan"
+  "notes": "86 proof \u00b7 'AAA 10' \u00b7 mostly Japan",
+  "image_url": "https://flaskfinewines.com/cdn/shop/files/94bd86bce1814f357747e0bf1ab42750.jpg?v=1683853765"
  },
  {
   "id": "bt-benchmark-old-no-8",
@@ -557,7 +671,8 @@
   "collection": "Benchmark",
   "type": "Bourbon",
   "status": "current",
-  "notes": "80 proof"
+  "notes": "80 proof",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/BENCHMARK_8_BOTTLE.png"
  },
  {
   "id": "bt-benchmark-top-floor",
@@ -565,7 +680,8 @@
   "collection": "Benchmark",
   "type": "Bourbon",
   "status": "current",
-  "notes": "86 proof"
+  "notes": "86 proof",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/BENCHMARK_TOP_FLOOR_BOTTLE.png"
  },
  {
   "id": "bt-benchmark-small-batch",
@@ -573,7 +689,8 @@
   "collection": "Benchmark",
   "type": "Bourbon",
   "status": "current",
-  "notes": "90 proof"
+  "notes": "90 proof",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/BENCHMARK_SMALL_BATCH_BOTTLE.png"
  },
  {
   "id": "bt-benchmark-bonded",
@@ -581,7 +698,8 @@
   "collection": "Benchmark",
   "type": "Bourbon",
   "status": "current",
-  "notes": "Bottled-in-bond \u00b7 100 proof"
+  "notes": "Bottled-in-bond \u00b7 100 proof",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/BENCHMARK_BONDED_BOTTLE.png"
  },
  {
   "id": "bt-benchmark-full-proof",
@@ -589,7 +707,8 @@
   "collection": "Benchmark",
   "type": "Bourbon",
   "status": "current",
-  "notes": "125 proof"
+  "notes": "125 proof",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/BENCHMARK_FULL_PROOF_BOTTLE.png"
  },
  {
   "id": "bt-benchmark-single-barrel",
@@ -597,7 +716,8 @@
   "collection": "Benchmark",
   "type": "Bourbon",
   "status": "current",
-  "notes": "100 proof"
+  "notes": "100 proof",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/BENCHMARK_SINGLE_BARREL_BOTTLE.png"
  },
  {
   "id": "bt-old-charter-8",
@@ -605,7 +725,8 @@
   "collection": "Old Charter",
   "type": "Bourbon",
   "status": "current",
-  "notes": "80 proof"
+  "notes": "80 proof",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/OLD_CHARTER_BOTTLE.png"
  },
  {
   "id": "bt-old-charter-oak-french-oak",
@@ -613,7 +734,8 @@
   "collection": "Old Charter",
   "type": "Bourbon",
   "status": "current",
-  "notes": "Old Charter Oak series \u00b7 92 proof \u00b7 limited"
+  "notes": "Old Charter Oak series \u00b7 92 proof \u00b7 limited",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/OLD_CHARTER_FRENCH-OAK_BOTTLE.png"
  },
  {
   "id": "bt-old-charter-oak-chinkapin",
@@ -621,7 +743,8 @@
   "collection": "Old Charter",
   "type": "Bourbon",
   "status": "current",
-  "notes": "Old Charter Oak series \u00b7 92 proof \u00b7 limited"
+  "notes": "Old Charter Oak series \u00b7 92 proof \u00b7 limited",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/OLD_CHARTER_CHINKAPIN_OAK_BOTTLE.png"
  },
  {
   "id": "bt-old-charter-oak-mongolian-oak",
@@ -629,7 +752,8 @@
   "collection": "Old Charter",
   "type": "Bourbon",
   "status": "current",
-  "notes": "Old Charter Oak series \u00b7 92 proof \u00b7 limited"
+  "notes": "Old Charter Oak series \u00b7 92 proof \u00b7 limited",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/OLD_CHARTER_MONGOLIAN_OAK_BOTTLE.png"
  },
  {
   "id": "bt-old-charter-oak-canadian-oak",
@@ -637,7 +761,8 @@
   "collection": "Old Charter",
   "type": "Bourbon",
   "status": "current",
-  "notes": "Old Charter Oak series \u00b7 92 proof \u00b7 limited"
+  "notes": "Old Charter Oak series \u00b7 92 proof \u00b7 limited",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/OLD_CHARTER_CANADIAN_OAK_BOTTLE.png"
  },
  {
   "id": "bt-old-charter-oak-spanish-oak",
@@ -645,7 +770,17 @@
   "collection": "Old Charter",
   "type": "Bourbon",
   "status": "current",
-  "notes": "Old Charter Oak series \u00b7 92 proof \u00b7 limited"
+  "notes": "Old Charter Oak series \u00b7 92 proof \u00b7 limited",
+  "image_url": "https://www.totalwine.com/dynamic/x1000,sq/images/2126238370/2126238370-1-fr.png"
+ },
+ {
+  "id": "bt-old-charter-oak-finest-oak",
+  "name": "Old Charter Oak \u2013 Finest Oak",
+  "collection": "Old Charter",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "Old Charter Oak series \u00b7 limited",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/12/OLD_CHARTER_FINEST_OAK_BOTTLE.png"
  },
  {
   "id": "bt-old-taylor-6-year",
@@ -653,7 +788,8 @@
   "collection": "Old Taylor",
   "type": "Bourbon",
   "status": "current",
-  "notes": "80 proof"
+  "notes": "80 proof",
+  "image_url": "https://flaviar.com/cdn/shop/files/Old-Taylor-6-Year-Old-Kentucky-Straight-Bourbon-Whiskey.png?v=1725519658&width=1946"
  },
  {
   "id": "bt-traveller-blend-no-40",
@@ -661,7 +797,17 @@
   "collection": "Traveller",
   "type": "Blended Whiskey",
   "status": "current",
-  "notes": "Chris Stapleton collaboration \u00b7 90 proof \u00b7 2023"
+  "notes": "Chris Stapleton collaboration \u00b7 90 proof \u00b7 2023",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/TRAVELLER_BOTTLE.png"
+ },
+ {
+  "id": "bt-traveller-full-proof",
+  "name": "Traveller Full Proof",
+  "collection": "Traveller",
+  "type": "Blended Whiskey",
+  "status": "current",
+  "notes": "Chris Stapleton collaboration \u00b7 full proof",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2026/08/TRAVELLER_FULL-PROOF-BOTTLE.png"
  },
  {
   "id": "bt-prohibition-collection-mirror-brook",
@@ -669,7 +815,8 @@
   "collection": "Prohibition Collection",
   "type": "Bourbon",
   "status": "current",
-  "notes": "Prohibition Collection \u00b7 375 ml"
+  "notes": "Prohibition Collection \u00b7 375 ml",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/PR2_MIRROR_BROOK_BOTTLE.png"
  },
  {
   "id": "bt-prohibition-collection-very-oldest-procurable",
@@ -677,7 +824,8 @@
   "collection": "Prohibition Collection",
   "type": "Bourbon",
   "status": "current",
-  "notes": "Prohibition Collection \u00b7 375 ml"
+  "notes": "Prohibition Collection \u00b7 375 ml",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/PR2_V.O.P._BOTTLE.png"
  },
  {
   "id": "bt-prohibition-collection-andersons-belle",
@@ -685,7 +833,8 @@
   "collection": "Prohibition Collection",
   "type": "Bourbon",
   "status": "current",
-  "notes": "Prohibition Collection \u00b7 375 ml"
+  "notes": "Prohibition Collection \u00b7 375 ml",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/PR2_ANDERSONS_BELLE_BOTTLE.png"
  },
  {
   "id": "bt-prohibition-collection-old-fashioned-mountain-corn",
@@ -693,7 +842,8 @@
   "collection": "Prohibition Collection",
   "type": "Bourbon",
   "status": "current",
-  "notes": "Prohibition Collection \u00b7 375 ml"
+  "notes": "Prohibition Collection \u00b7 375 ml",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/PR2_OLD_FASHIONED_MOUNTAIN_CORN_BOTTLE.png"
  },
  {
   "id": "bt-prohibition-collection-silver-wedding-rye",
@@ -701,6 +851,70 @@
   "collection": "Prohibition Collection",
   "type": "Rye",
   "status": "current",
-  "notes": "Prohibition Collection \u00b7 375 ml"
+  "notes": "Prohibition Collection \u00b7 375 ml",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/PR2_SILVER_WEDDING_BOTTLE.png"
+ },
+ {
+  "id": "bt-prohibition-collection-old-stagg",
+  "name": "Prohibition Collection Old Stagg",
+  "collection": "Prohibition Collection",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "Prohibition Collection #1 \u00b7 375 ml",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2025/11/PR1_OLD_STAGG_BOTTLE.png"
+ },
+ {
+  "id": "bt-prohibition-collection-three-feathers",
+  "name": "Prohibition Collection Three Feathers",
+  "collection": "Prohibition Collection",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "Prohibition Collection \u00b7 375 ml",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2026/12/THREE_FEATHERS_BOTTLE.png"
+ },
+ {
+  "id": "bt-prohibition-collection-cove-spring",
+  "name": "Prohibition Collection Cove Spring",
+  "collection": "Prohibition Collection",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "Prohibition Collection #3 \u00b7 375 ml",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2026/06/product-cove-spring.png"
+ },
+ {
+  "id": "bt-prohibition-collection-henry-watterson",
+  "name": "Prohibition Collection Henry Watterson",
+  "collection": "Prohibition Collection",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "Prohibition Collection #3 \u00b7 375 ml",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2026/06/product-henry-watterson.png"
+ },
+ {
+  "id": "bt-prohibition-collection-kentucky-river",
+  "name": "Prohibition Collection Kentucky River",
+  "collection": "Prohibition Collection",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "Prohibition Collection #3 \u00b7 375 ml",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2026/06/product-kentucky-river.png"
+ },
+ {
+  "id": "bt-prohibition-collection-walter-b-duffy",
+  "name": "Prohibition Collection Walter B. Duffy",
+  "collection": "Prohibition Collection",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "Prohibition Collection #3 \u00b7 375 ml",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2026/06/product-walter-b-duffy.png"
+ },
+ {
+  "id": "bt-prohibition-collection-john-g-carlisle",
+  "name": "Prohibition Collection John G. Carlisle",
+  "collection": "Prohibition Collection",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "Prohibition Collection #3 \u00b7 375 ml",
+  "image_url": "https://cms.buffalotracedistillery.com/wp-content/uploads/2026/06/BTDPC3-Carlisle-Bottle.png"
  }
 ]

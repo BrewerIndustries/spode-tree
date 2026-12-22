@@ -99,7 +99,9 @@ export async function GET(_req: NextRequest, { params }: { params: Promise<{ id:
     }
   }
   getDb(); // creates data/covers on a fresh install
-  const hash = createHash("sha1").update(id).digest("hex");
+  // Keyed on the photo URL too, so a new or corrected image_url replaces
+  // whatever an earlier search picked.
+  const hash = createHash("sha1").update(entry.image_url ? `${id}|${entry.image_url}` : id).digest("hex");
   let file = cached(hash);
   if (!file) {
     let p = inflight.get(hash);
