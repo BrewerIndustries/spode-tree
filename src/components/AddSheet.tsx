@@ -77,7 +77,11 @@ type Proposal = {
   wish?: boolean;
   image?: string | null;
 };
-type Turn = { role: "user"; text: string; preview?: string } | { role: "assistant"; text: string; proposals: Proposal[] };
+type Rung = { id: string; label: string };
+type Ask = { history: unknown[]; text: string; image?: { data: string; type: string } };
+type Turn =
+  | { role: "user"; text: string; preview?: string }
+  | { role: "assistant"; text: string; proposals: Proposal[]; model: string; rung: number; note?: string; ask: Ask };
 
 function Assistant({ area, onAdded }: { area: Area | null; onAdded: (item: Item) => void }) {
   const [turns, setTurns] = useState<Turn[]>([]);
@@ -86,30 +90,33 @@ function Assistant({ area, onAdded }: { area: Area | null; onAdded: (item: Item)
   const [photo, setPhoto] = useState<{ data: string; type: string; preview: string } | null>(null);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
+  const [ladder, setLadder] = useState<Rung[]>([]);
+  const [startRung, setStartRung] = useState(0);
   const fileRef = useRef<HTMLInputElement>(null);
   const endRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => endRef.current?.scrollIntoView({ behavior: "smooth", block: "end" }), [turns, busy]);
+  useEffect(() => {
+    fetch("/api/assistant")
+      .then((r) => r.json())
+      .then((d: { ladder?: Rung[] }) => setLadder(d.ladder ?? []))
+      .catch(() => {});
+  }, []);
 
-  async function send(e?: React.FormEvent) {
-    e?.preventDefault();
-    if (busy || (!text.trim() && !photo)) return;
-    const msg = text.trim();
-    setTurns((t) => [...t, { role: "user", text: msg || "What is this?", preview: photo?.preview }]);
-    setText("");
-    const img = photo;
-    setPhoto(null);
+  // Ask the server; `replace` re-asks the last question on a stronger model.
+  async function ask(a: Ask, rung: number, replace: boolean) {
     setBusy(true);
     setError("");
     try {
       const res = await fetch("/api/assistant", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ history, text: msg, image: img ? { data: img.data, type: img.type } : undefined, area: area?.key }),
+        body: JSON.stringify({ ...a, area: area?.key, rung }),
       });
-      const data = await parse<{ text: string; proposals: Proposal[]; history: unknown[] }>(res);
+      const data = await parse<{ text: string; proposals: Proposal[]; history: unknown[]; model: string; rung: number; note?: string }>(res);
       setHistory(data.history);
-      setTurns((t) => [...t, { role: "assistant", text: data.text, proposals: data.proposals }]);
+      const turn: Turn = { role: "assistant", text: data.text, proposals: data.proposals, model: data.model, rung: data.rung, note: data.note, ask: a };
+      setTurns((t) => (replace ? [...t.slice(0, -1), turn] : [...t, turn]));
     } catch (err) {
       setError((err as Error).message);
     } finally {
@@ -117,8 +124,32 @@ function Assistant({ area, onAdded }: { area: Area | null; onAdded: (item: Item)
     }
   }
 
+  function send(e?: React.FormEvent) {
+    e?.preventDefault();
+    if (busy || (!text.trim() && !photo)) return;
+    const msg = text.trim();
+    setTurns((t) => [...t, { role: "user", text: msg || "What is this?", preview: photo?.preview }]);
+    setText("");
+    const img = photo;
+    setPhoto(null);
+    ask({ history, text: msg, image: img ? { data: img.data, type: img.type } : undefined }, startRung, false);
+  }
+
   return (
     <div className="flex flex-col gap-3">
+      {ladder.length > 1 && (
+        <label className="flex items-center gap-2 self-end text-xs text-[var(--muted)]">
+          Model
+          <select className="field !w-auto !py-1 text-xs" value={startRung} onChange={(e) => setStartRung(Number(e.target.value))}>
+            {ladder.map((r, i) => (
+              <option key={r.id} value={i}>
+                {r.label}
+                {i === 0 ? " (default)" : ""}
+              </option>
+            ))}
+          </select>
+        </label>
+      )}
       {turns.length === 0 && (
         <p className="text-sm text-[var(--muted)]">
           Describe it or snap a photo, e.g. <em>“Weller Full Proof I picked up last week”</em>, <em>“the gold Spode
@@ -140,6 +171,14 @@ function Assistant({ area, onAdded }: { area: Area | null; onAdded: (item: Item)
             {t.proposals.map((p, j) => (
               <ProposalCard key={j} p={p} onAdded={onAdded} />
             ))}
+            <div className="flex flex-wrap items-center gap-2 text-xs text-[var(--muted)]">
+              <span>{t.note ?? t.model}</span>
+              {i === turns.length - 1 && t.rung < ladder.length - 1 && (
+                <button type="button" className="btn btn-sm" disabled={busy} onClick={() => ask(t.ask, t.rung + 1, true)}>
+                  Ask {ladder[t.rung + 1].label} instead
+                </button>
+              )}
+            </div>
           </div>
         ),
       )}

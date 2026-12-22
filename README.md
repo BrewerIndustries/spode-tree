@@ -14,7 +14,7 @@ hub page, an area per collection:
 - **Checkbox on every photo** → in my collection; tap for quantity, notes and details.
 - **♡ Wishlist** in every area, plus `/wishlist` across all of them. Ticking an item as
   owned takes it off the wishlist.
-- **+ Add**: "✨ Ask AI" (describe it or attach a photo; Claude searches the web,
+- **+ Add**: "✨ Ask AI" (describe it or attach a photo; a model on OpenRouter, DeepSeek first with a ladder of stronger ones, searches the web,
   checks the catalog and proposes the item to add as owned or wishlist), "Search the
   web" (image search → pick a result), or "Type it in".
 - Covers for catalog entries without a shipped photo are fetched once and cached on the
@@ -26,7 +26,7 @@ hub page, an area per collection:
 | PROD | https://collections.dabrewer.dev     | 4860 | `main` |
 | DEV  | https://collections.dev.dabrewer.dev | 4870 | `dev`  |
 
-The old `spode.*` hostnames redirect here. Settings (`ANTHROPIC_API_KEY`, optional
+The old `spode.*` hostnames redirect here. Settings (OpenRouter key and model ladder, optional
 `BRAVE_SEARCH_API_KEY`) are in [.env.example](.env.example). Deploy notes:
 [deploy/README.md](deploy/README.md).
 

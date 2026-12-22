@@ -12,8 +12,9 @@ that pulls through a read-only deploy key (`~/.ssh/spode-tree-deploy`, host alia
 Each environment has its own SQLite DB at `data/spode.db (+ data/images/ for photos of pieces you add)`. Dev's `.env` holds
 `JARVIS_ENV=dev`; prod's `.env` has no such line.
 
-Both `.env` files need `ANTHROPIC_API_KEY` for "✨ Add with AI" (optional
-`BRAVE_SEARCH_API_KEY` for better web image search); see `.env.example`.
+"✨ Add with AI" uses OpenRouter: the key comes from `OPENROUTER_API_KEY` in `.env` or
+`~/.config/jarvis/openrouter.env` (shared with the other Jarvis apps). Optional
+`BRAVE_SEARCH_API_KEY` gives better web image search; see `.env.example`.
 The old `spode.*` hostnames 301 to `collections.*` (see nginx.conf).
 
 ## Tailnet-only

@@ -9,7 +9,7 @@
     "TypeScript",
     "Tailwind CSS v4",
     "SQLite (better-sqlite3)",
-    "Claude API"
+    "OpenRouter (DeepSeek ladder)"
   ],
   "status": {
     "prod": "live",

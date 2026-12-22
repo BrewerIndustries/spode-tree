@@ -10,7 +10,6 @@
     "catalog": "node scripts/build-catalog.mjs"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^1.23.0",
     "better-sqlite3": "^12.4.1",
     "next": "16.3.6",
     "react": "19.2.4",
