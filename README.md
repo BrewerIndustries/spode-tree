@@ -6,7 +6,7 @@ hub page, an area per collection:
 | Area | Path | Catalog |
 | ---- | ---- | ------- |
 | Spode Christmas Tree | `/spode` | every piece, with photos (2,048 entries) |
-| Funko Pop! | `/funko` | ~10.5k Pops from the 2021 open dataset + every Pop! in funko.com's product sitemap |
+| Funko Pop! | `/funko` | ~28k from POP's Today's export (server-only, see deploy/README); 2021 open dataset as fallback |
 | Bourbon › Buffalo Trace | `/bourbon/buffalo-trace` | every Buffalo Trace Distillery brand (Weller, Van Winkle, Eagle Rare, Blanton's, E.H. Taylor, Stagg, Sazerac, …) |
 | Bourbon › Penelope | `/bourbon/penelope` | Penelope's core range and series |
 | Bourbon › Other bottles | `/bourbon/other` | no catalog: add any bottle by web search |
@@ -34,8 +34,8 @@ The old `spode.*` hostnames redirect here. Settings (`ANTHROPIC_API_KEY`, option
 
 - `src/data/catalogs/<area>.json`, one per catalog area. Item ids are global: Spode keeps
   its original bare slugs (so existing checkmarks carry over), others are prefixed
-  (`funko-`, `funko-com-`, `bt-`, `pen-`).
-- Funko: `scripts/build-funko.py` (open dataset) then `scripts/import-funko-sitemap.mjs`.
+  (`funko-`, `funko-pt-`, `bt-`, `pen-`).
+- Funko: `scripts/build-funko-popstoday.py` (POP's Today export → data dir, never committed); `scripts/build-funko.py` builds the shipped fallback.
 - Bourbon: hand-curated `catalog/bourbon.json` (sources listed inside) →
   `scripts/build-bourbon.py`.
 - Spode: see below.

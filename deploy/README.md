@@ -59,15 +59,14 @@ sudo systemctl enable --now spode-tree
 # DNS (prod only): A spode → 100.102.159.57, proxied:false (Cloudflare API, token in /etc/cloudflare/credentials.ini)
 ```
 
-## Funko catalog refresh
+## Funko catalog (not in git)
 
-`src/data/catalogs/funko.json` is the 2021 open dataset (`scripts/build-funko.py`) plus
-every Pop! in funko.com's public product sitemap. To pick up new releases, on a machine
-with internet:
+The full Funko catalog (~28k entries) is built from POP's Today's export, shared with
+Dan for personal use. The repo is public, so it lives only in each server's data dir:
 
 ```bash
-node scripts/import-funko-sitemap.mjs   # one request to funko.com/csitemap_product.xml
+scp pops_today_all_pops.csv dan@100.102.159.57:/tmp/
+ssh dan@100.102.159.57 'cd /opt/spode-tree-dev && python3 scripts/build-funko-popstoday.py /tmp/pops_today_all_pops.csv data/catalogs/funko.json && sudo systemctl restart spode-tree-dev'
 ```
 
-Names from the sitemap come from the URL slug; the first time such a Pop is shown the
-server reads its product page once for the real name, series and photo (cached in the DB).
+Without it the app falls back to the shipped 2021 open dataset (`src/data/catalogs/funko.json`).

@@ -1,5 +1,5 @@
 import { existsSync, readFileSync } from "fs";
-import { join } from "path";
+import { dirname, join } from "path";
 import { itemAreas } from "./areas";
 import type { CatalogEntry } from "./types";
 
@@ -7,6 +7,13 @@ import type { CatalogEntry } from "./types";
 // Ids are unique across all catalogs: Spode ids are bare slugs (kept from the
 // single-collection days so existing checkmarks stay attached), the rest are
 // prefixed (funko-…, bt-…, pen-…).
+//
+// A catalog in the data directory (next to the DB, gitignored) replaces the
+// shipped one. The full Funko catalog lives there: it is built from POP's Today's
+// export, which was shared with Dan for personal use and must not go in this
+// public repo (scripts/build-funko-popstoday.py).
+
+const DATA_DIR = dirname(process.env.SPODE_DB_PATH ?? join(process.cwd(), "data", "spode.db"));
 
 type Loaded = { byArea: Map<string, CatalogEntry[]>; byId: Map<string, CatalogEntry & { area: string }> };
 
@@ -16,7 +23,8 @@ function load(): Loaded {
   const byArea = new Map<string, CatalogEntry[]>();
   const byId = new Map<string, CatalogEntry & { area: string }>();
   for (const a of itemAreas()) {
-    const file = join(process.cwd(), "src", "data", "catalogs", `${a.key}.json`);
+    const local = join(DATA_DIR, "catalogs", `${a.key}.json`);
+    const file = existsSync(local) ? local : join(process.cwd(), "src", "data", "catalogs", `${a.key}.json`);
     const list = existsSync(file) ? (JSON.parse(readFileSync(file, "utf8")) as CatalogEntry[]) : [];
     byArea.set(a.key, list);
     for (const e of list) byId.set(e.id, { ...e, area: a.key });

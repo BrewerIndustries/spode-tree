@@ -1,9 +1,8 @@
 import { getDb } from "./db";
 
-// funko.com sitemap entries (scripts/import-funko-sitemap.mjs) ship with a name
-// guessed from the URL and no photo. The first time one is shown, the cover
-// route reads its product page once and keeps the real name, fandom and photo
-// here; listItems() lays these over the catalog entry.
+// Catalog entries with a product page but no photo URL (source_url only): the
+// first time one is shown, the cover route reads its product page once and keeps
+// the real name, fandom and photo here; listItems() lays these over the entry.
 
 export type Meta = { name: string | null; collection: string | null; image_url: string | null };
 
