@@ -1,0 +1,9 @@
+[Unit]
+Description=Collections: back up changed data to Cloudflare R2
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=dan
+ExecStart=/opt/spode-tree-dev/deploy/backup.sh

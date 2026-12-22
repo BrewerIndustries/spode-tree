@@ -72,3 +72,35 @@ ssh dan@100.102.159.57 'cd /opt/spode-tree-dev && python3 scripts/build-funko-po
 ```
 
 Without it the app falls back to the shipped 2021 open dataset (`src/data/catalogs/funko.json`).
+
+## Backups (Cloudflare R2)
+
+Everything you enter lives in each environment's `data/spode.db` plus `data/images/`.
+Deploys never touch it. `collections-backup.timer` runs [backup.sh](backup.sh) overnight
+(about 3:30): for prod and dev it takes a safe online copy of the database, checks it,
+and uploads `collections-<env>-<time>.tar.gz` to R2 under `collections/<env>/`, **only
+if your data or uploaded photos changed** since the last upload. A copy of each upload
+is also kept in `~/backups/collections/` for 30 days. Catalog caches (`catalog_meta`,
+`data/covers`) don't count as changes and aren't backed up.
+
+One-time setup:
+
+1. Cloudflare dashboard → **R2** → **Create bucket** `collections-backups` (private).
+   Optional: bucket → Settings → Object lifecycle rule to delete objects after, say, 365 days.
+2. R2 → **Manage R2 API Tokens** → **Create API token**: permission *Object Read & Write*,
+   scoped to that bucket. Keep the page open for the Access Key ID and Secret.
+3. From your Mac: `ssh -t dan@100.102.159.57 /opt/spode-tree-dev/deploy/r2-setup.sh`
+   and paste the account ID, bucket, key ID and secret (the secret is hidden).
+   It saves `~/.config/jarvis/r2-backup.env` (mode 600) and runs a first backup.
+4. Install the timer (once):
+
+```bash
+sudo cp /opt/spode-tree-dev/deploy/collections-backup.{service,timer} /etc/systemd/system/
+sudo systemctl daemon-reload && sudo systemctl enable --now collections-backup.timer
+systemctl list-timers collections-backup.timer      # next run
+journalctl -u collections-backup -n 20              # last run's result
+```
+
+Restore: download the archive from R2 (dashboard or `~/backups/collections/`), stop the
+service, put `spode.db` and `images/` back into the environment's `data/`, start it.
+
