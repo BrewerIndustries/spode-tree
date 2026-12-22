@@ -10,6 +10,8 @@ next-env.d.ts
 /data/*.db
 /data/*.db-*
 /data/images
+/data/covers
+/data/catalogs
 .env
 .env.local
 .env*.local

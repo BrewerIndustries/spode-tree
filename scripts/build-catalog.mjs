@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Build src/data/catalog.json + public/items/*.jpg from a raw research file.
+// Build src/data/catalogs/spode.json + public/items/*.jpg from a raw research file.
 //
 //   node scripts/build-catalog.mjs <raw.json>
 //
@@ -99,5 +99,5 @@ const keep = new Set(out.map((e) => `${e.id}.jpg`));
 for (const f of readdirSync(OUT_DIR)) if (f.endsWith(".jpg") && !keep.has(f)) unlinkSync(join(OUT_DIR, f));
 
 const catalog = out.map(({ image_url, ...rest }) => rest); // eslint-disable-line no-unused-vars
-writeFileSync("src/data/catalog.json", JSON.stringify(catalog, null, 1) + "\n");
+writeFileSync("src/data/catalogs/spode.json", JSON.stringify(catalog, null, 1) + "\n");
 console.log(`catalog: ${catalog.length} items · ${ok} with images · ${failed} downloads failed`);

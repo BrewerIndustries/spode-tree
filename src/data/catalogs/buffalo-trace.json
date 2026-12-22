@@ -1,0 +1,706 @@
+[
+ {
+  "id": "bt-buffalo-trace-kentucky-straight-bourbon",
+  "name": "Buffalo Trace Kentucky Straight Bourbon",
+  "collection": "Buffalo Trace",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "90 proof \u00b7 NAS (about 8 years) \u00b7 Mash Bill #1 (low rye)"
+ },
+ {
+  "id": "bt-buffalo-trace-single-barrel-select",
+  "name": "Buffalo Trace Single Barrel Select",
+  "collection": "Buffalo Trace",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "Store-pick single barrels \u00b7 90 proof \u00b7 Mash Bill #1"
+ },
+ {
+  "id": "bt-buffalo-trace-kosher-wheat-recipe",
+  "name": "Buffalo Trace Kosher Wheat Recipe",
+  "collection": "Buffalo Trace",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "Wheated bourbon \u00b7 94 proof \u00b7 ~7 years \u00b7 cRc kosher"
+ },
+ {
+  "id": "bt-buffalo-trace-kosher-rye-recipe",
+  "name": "Buffalo Trace Kosher Rye Recipe",
+  "collection": "Buffalo Trace",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "Bourbon (rye recipe) \u00b7 94 proof \u00b7 ~7 years \u00b7 cRc kosher"
+ },
+ {
+  "id": "bt-buffalo-trace-bourbon-cream",
+  "name": "Buffalo Trace Bourbon Cream",
+  "collection": "Buffalo Trace",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "Bourbon cream liqueur \u00b7 30 proof"
+ },
+ {
+  "id": "bt-buffalo-trace-experimental-collection",
+  "name": "Buffalo Trace Experimental Collection",
+  "collection": "Buffalo Trace",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "375 ml one-off experiments (grains, oak, entry proof, warehouses) \u00b7 note the release in My notes"
+ },
+ {
+  "id": "bt-buffalo-trace-single-oak-project",
+  "name": "Buffalo Trace Single Oak Project",
+  "collection": "Buffalo Trace",
+  "type": "Bourbon",
+  "status": "discontinued",
+  "notes": "2011\u20132014 \u00b7 192 single-barrel 375 ml bottles \u00b7 note the barrel number in My notes"
+ },
+ {
+  "id": "bt-buffalo-trace-o-f-c-vintage",
+  "name": "Buffalo Trace O.F.C. Vintage",
+  "collection": "Buffalo Trace",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "Vintage-dated Old Fire Copper bourbon in crystal decanter \u00b7 note the vintage year in My notes"
+ },
+ {
+  "id": "bt-buffalo-trace-kosher-straight-rye",
+  "name": "Buffalo Trace Kosher Straight Rye",
+  "collection": "Buffalo Trace",
+  "type": "Rye",
+  "status": "current",
+  "notes": "Rye \u00b7 94 proof \u00b7 ~7 years \u00b7 cRc kosher"
+ },
+ {
+  "id": "bt-buffalo-trace-white-dog-mash-1",
+  "name": "Buffalo Trace White Dog Mash #1",
+  "collection": "Buffalo Trace",
+  "type": "White Dog",
+  "status": "current",
+  "notes": "Unaged new-make \u00b7 125 proof"
+ },
+ {
+  "id": "bt-buffalo-trace-white-dog-wheated-mash",
+  "name": "Buffalo Trace White Dog Wheated Mash",
+  "collection": "Buffalo Trace",
+  "type": "White Dog",
+  "status": "current",
+  "notes": "Unaged new-make \u00b7 125 proof"
+ },
+ {
+  "id": "bt-buffalo-trace-white-dog-rye-mash",
+  "name": "Buffalo Trace White Dog Rye Mash",
+  "collection": "Buffalo Trace",
+  "type": "White Dog",
+  "status": "current",
+  "notes": "Unaged new-make \u00b7 125 proof"
+ },
+ {
+  "id": "bt-eagle-rare-10-year",
+  "name": "Eagle Rare 10 Year",
+  "collection": "Eagle Rare",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "90 proof \u00b7 single barrel \u00b7 Mash Bill #1"
+ },
+ {
+  "id": "bt-eagle-rare-10-year-single-barrel-select",
+  "name": "Eagle Rare 10 Year Single Barrel Select",
+  "collection": "Eagle Rare",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "Store pick \u00b7 90 proof"
+ },
+ {
+  "id": "bt-eagle-rare-12-year",
+  "name": "Eagle Rare 12 Year",
+  "collection": "Eagle Rare",
+  "type": "Bourbon",
+  "status": "discontinued",
+  "notes": "Export / special release \u00b7 90 proof"
+ },
+ {
+  "id": "bt-eagle-rare-17-year",
+  "name": "Eagle Rare 17 Year",
+  "collection": "Eagle Rare",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "Buffalo Trace Antique Collection \u00b7 101 proof \u00b7 annual"
+ },
+ {
+  "id": "bt-eagle-rare-25-year",
+  "name": "Eagle Rare 25 Year",
+  "collection": "Eagle Rare",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "101 proof \u00b7 crystal decanter \u00b7 first released 2023"
+ },
+ {
+  "id": "bt-eagle-rare-double-eagle-very-rare-20-year",
+  "name": "Double Eagle Very Rare 20 Year",
+  "collection": "Eagle Rare",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "90 proof \u00b7 hand-blown crystal decanter"
+ },
+ {
+  "id": "bt-eagle-rare-101",
+  "name": "Eagle Rare 101",
+  "collection": "Eagle Rare",
+  "type": "Bourbon",
+  "status": "discontinued",
+  "notes": "Older 101-proof Eagle Rare (Seagram era)"
+ },
+ {
+  "id": "bt-blantons-original-single-barrel",
+  "name": "Blanton's Original Single Barrel",
+  "collection": "Blanton's",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "93 proof \u00b7 Mash Bill #2 (high rye) \u00b7 Warehouse H \u00b7 collect the 8 stopper letters"
+ },
+ {
+  "id": "bt-blantons-gold-edition",
+  "name": "Blanton's Gold Edition",
+  "collection": "Blanton's",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "103 proof \u00b7 single barrel \u00b7 mostly export"
+ },
+ {
+  "id": "bt-blantons-straight-from-the-barrel",
+  "name": "Blanton's Straight from the Barrel",
+  "collection": "Blanton's",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "Barrel proof, uncut & unfiltered \u00b7 mostly export"
+ },
+ {
+  "id": "bt-blantons-special-reserve",
+  "name": "Blanton's Special Reserve",
+  "collection": "Blanton's",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "80 proof \u00b7 green label \u00b7 export"
+ },
+ {
+  "id": "bt-blantons-black",
+  "name": "Blanton's Black",
+  "collection": "Blanton's",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "80 proof \u00b7 Japan export"
+ },
+ {
+  "id": "bt-blantons-red",
+  "name": "Blanton's Red",
+  "collection": "Blanton's",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "Takara Red \u00b7 Japan export"
+ },
+ {
+  "id": "bt-blantons-silver-edition",
+  "name": "Blanton's Silver Edition",
+  "collection": "Blanton's",
+  "type": "Bourbon",
+  "status": "discontinued",
+  "notes": "98 proof \u00b7 duty-free"
+ },
+ {
+  "id": "bt-w-l-weller-special-reserve",
+  "name": "W.L. Weller Special Reserve",
+  "collection": "W.L. Weller",
+  "type": "Wheated Bourbon",
+  "status": "current",
+  "notes": "90 proof \u00b7 wheated \u00b7 the 'green label'"
+ },
+ {
+  "id": "bt-w-l-weller-antique-107",
+  "name": "W.L. Weller Antique 107",
+  "collection": "W.L. Weller",
+  "type": "Wheated Bourbon",
+  "status": "current",
+  "notes": "107 proof \u00b7 wheated"
+ },
+ {
+  "id": "bt-w-l-weller-12-year",
+  "name": "W.L. Weller 12 Year",
+  "collection": "W.L. Weller",
+  "type": "Wheated Bourbon",
+  "status": "current",
+  "notes": "90 proof \u00b7 wheated \u00b7 12 years"
+ },
+ {
+  "id": "bt-w-l-weller-full-proof",
+  "name": "W.L. Weller Full Proof",
+  "collection": "W.L. Weller",
+  "type": "Wheated Bourbon",
+  "status": "current",
+  "notes": "114 proof \u00b7 non-chill filtered \u00b7 barrel-entry proof"
+ },
+ {
+  "id": "bt-w-l-weller-single-barrel",
+  "name": "W.L. Weller Single Barrel",
+  "collection": "W.L. Weller",
+  "type": "Wheated Bourbon",
+  "status": "current",
+  "notes": "97 proof \u00b7 single barrel \u00b7 introduced 2020"
+ },
+ {
+  "id": "bt-w-l-weller-c-y-p-b",
+  "name": "W.L. Weller C.Y.P.B.",
+  "collection": "W.L. Weller",
+  "type": "Wheated Bourbon",
+  "status": "current",
+  "notes": "Craft Your Perfect Bourbon \u00b7 95 proof \u00b7 fan-designed recipe"
+ },
+ {
+  "id": "bt-w-l-weller-millennium",
+  "name": "W.L. Weller Millennium",
+  "collection": "W.L. Weller",
+  "type": "Wheated Bourbon",
+  "status": "current",
+  "notes": "Blend of 18\u201323+ year wheated bourbons \u00b7 2023"
+ },
+ {
+  "id": "bt-w-l-weller-aged-7-years",
+  "name": "W.L. Weller Aged 7 Years",
+  "collection": "W.L. Weller",
+  "type": "Wheated Bourbon",
+  "status": "discontinued",
+  "notes": "Older 7-year label \u00b7 90 proof"
+ },
+ {
+  "id": "bt-w-l-weller-william-larue-weller",
+  "name": "William Larue Weller",
+  "collection": "W.L. Weller",
+  "type": "Wheated Bourbon",
+  "status": "current",
+  "notes": "Buffalo Trace Antique Collection \u00b7 barrel proof (usually 120s) \u00b7 12+ years"
+ },
+ {
+  "id": "bt-daniel-weller-emmer-wheat-recipe",
+  "name": "Daniel Weller Emmer Wheat Recipe",
+  "collection": "Daniel Weller",
+  "type": "Wheated Bourbon",
+  "status": "current",
+  "notes": "Ancient emmer-wheat recipe \u00b7 2023 \u00b7 ultra-limited"
+ },
+ {
+  "id": "bt-daniel-weller-wheated-bourbon-later-releases",
+  "name": "Daniel Weller Wheated Bourbon (later releases)",
+  "collection": "Daniel Weller",
+  "type": "Wheated Bourbon",
+  "status": "current",
+  "notes": "Later Daniel Weller releases \u00b7 note the batch/year in My notes"
+ },
+ {
+  "id": "bt-van-winkle-old-rip-van-winkle-10-year",
+  "name": "Old Rip Van Winkle 10 Year",
+  "collection": "Van Winkle",
+  "type": "Wheated Bourbon",
+  "status": "current",
+  "notes": "107 proof \u00b7 wheated \u00b7 annual allocation"
+ },
+ {
+  "id": "bt-van-winkle-van-winkle-special-reserve-12-year-lot-b",
+  "name": "Van Winkle Special Reserve 12 Year Lot B",
+  "collection": "Van Winkle",
+  "type": "Wheated Bourbon",
+  "status": "current",
+  "notes": "90.4 proof \u00b7 wheated \u00b7 annual allocation"
+ },
+ {
+  "id": "bt-van-winkle-pappy-van-winkles-family-reserve-15-year",
+  "name": "Pappy Van Winkle's Family Reserve 15 Year",
+  "collection": "Van Winkle",
+  "type": "Wheated Bourbon",
+  "status": "current",
+  "notes": "107 proof \u00b7 wheated"
+ },
+ {
+  "id": "bt-van-winkle-pappy-van-winkles-family-reserve-20-year",
+  "name": "Pappy Van Winkle's Family Reserve 20 Year",
+  "collection": "Van Winkle",
+  "type": "Wheated Bourbon",
+  "status": "current",
+  "notes": "90.4 proof \u00b7 wheated"
+ },
+ {
+  "id": "bt-van-winkle-pappy-van-winkles-family-reserve-23-year",
+  "name": "Pappy Van Winkle's Family Reserve 23 Year",
+  "collection": "Van Winkle",
+  "type": "Wheated Bourbon",
+  "status": "current",
+  "notes": "95.6 proof \u00b7 wheated"
+ },
+ {
+  "id": "bt-van-winkle-old-rip-van-winkle-25-year",
+  "name": "Old Rip Van Winkle 25 Year",
+  "collection": "Van Winkle",
+  "type": "Wheated Bourbon",
+  "status": "discontinued",
+  "notes": "Decanter \u00b7 2017 one-time release"
+ },
+ {
+  "id": "bt-van-winkle-van-winkle-family-reserve-rye-13-year",
+  "name": "Van Winkle Family Reserve Rye 13 Year",
+  "collection": "Van Winkle",
+  "type": "Rye",
+  "status": "current",
+  "notes": "95.6 proof \u00b7 annual allocation"
+ },
+ {
+  "id": "bt-colonel-e-h-taylor-jr-small-batch",
+  "name": "Colonel E.H. Taylor, Jr. Small Batch",
+  "collection": "Colonel E.H. Taylor, Jr.",
+  "type": "Bottled in Bond",
+  "status": "current",
+  "notes": "Bottled-in-bond \u00b7 100 proof"
+ },
+ {
+  "id": "bt-colonel-e-h-taylor-jr-single-barrel",
+  "name": "Colonel E.H. Taylor, Jr. Single Barrel",
+  "collection": "Colonel E.H. Taylor, Jr.",
+  "type": "Bottled in Bond",
+  "status": "current",
+  "notes": "Bottled-in-bond \u00b7 100 proof"
+ },
+ {
+  "id": "bt-colonel-e-h-taylor-jr-barrel-proof",
+  "name": "Colonel E.H. Taylor, Jr. Barrel Proof",
+  "collection": "Colonel E.H. Taylor, Jr.",
+  "type": "Bottled in Bond",
+  "status": "current",
+  "notes": "Uncut, unfiltered \u00b7 batch proofs ~120\u2013130"
+ },
+ {
+  "id": "bt-colonel-e-h-taylor-jr-straight-rye",
+  "name": "Colonel E.H. Taylor, Jr. Straight Rye",
+  "collection": "Colonel E.H. Taylor, Jr.",
+  "type": "Rye",
+  "status": "current",
+  "notes": "Bottled-in-bond rye \u00b7 100 proof \u00b7 rye & malted barley, no corn"
+ },
+ {
+  "id": "bt-colonel-e-h-taylor-jr-barrel-proof-rye",
+  "name": "Colonel E.H. Taylor, Jr. Barrel Proof Rye",
+  "collection": "Colonel E.H. Taylor, Jr.",
+  "type": "Rye",
+  "status": "current",
+  "notes": "Uncut rye \u00b7 ~129 proof"
+ },
+ {
+  "id": "bt-colonel-e-h-taylor-jr-four-grain",
+  "name": "Colonel E.H. Taylor, Jr. Four Grain",
+  "collection": "Colonel E.H. Taylor, Jr.",
+  "type": "Bottled in Bond",
+  "status": "current",
+  "notes": "Bottled-in-bond \u00b7 corn, rye, wheat, malted barley \u00b7 limited"
+ },
+ {
+  "id": "bt-colonel-e-h-taylor-jr-seasoned-wood",
+  "name": "Colonel E.H. Taylor, Jr. Seasoned Wood",
+  "collection": "Colonel E.H. Taylor, Jr.",
+  "type": "Bottled in Bond",
+  "status": "current",
+  "notes": "Bottled-in-bond \u00b7 experimental barrel seasoning \u00b7 limited"
+ },
+ {
+  "id": "bt-colonel-e-h-taylor-jr-cured-oak",
+  "name": "Colonel E.H. Taylor, Jr. Cured Oak",
+  "collection": "Colonel E.H. Taylor, Jr.",
+  "type": "Bottled in Bond",
+  "status": "discontinued",
+  "notes": "Bottled-in-bond \u00b7 2016 \u00b7 limited"
+ },
+ {
+  "id": "bt-colonel-e-h-taylor-jr-old-fashioned-sour-mash",
+  "name": "Colonel E.H. Taylor, Jr. Old Fashioned Sour Mash",
+  "collection": "Colonel E.H. Taylor, Jr.",
+  "type": "Bottled in Bond",
+  "status": "discontinued",
+  "notes": "Bottled-in-bond \u00b7 2011 \u00b7 limited"
+ },
+ {
+  "id": "bt-colonel-e-h-taylor-jr-warehouse-c-tornado-surviving",
+  "name": "Colonel E.H. Taylor, Jr. Warehouse C Tornado Surviving",
+  "collection": "Colonel E.H. Taylor, Jr.",
+  "type": "Bottled in Bond",
+  "status": "discontinued",
+  "notes": "Bottled-in-bond \u00b7 2011 \u00b7 barrels that survived the 2006 tornado"
+ },
+ {
+  "id": "bt-colonel-e-h-taylor-jr-amaranth-grain-of-the-gods",
+  "name": "Colonel E.H. Taylor, Jr. Amaranth Grain of the Gods",
+  "collection": "Colonel E.H. Taylor, Jr.",
+  "type": "Bottled in Bond",
+  "status": "current",
+  "notes": "Bottled-in-bond \u00b7 amaranth in the mash \u00b7 2021"
+ },
+ {
+  "id": "bt-colonel-e-h-taylor-jr-18-year-marriage",
+  "name": "Colonel E.H. Taylor, Jr. 18 Year Marriage",
+  "collection": "Colonel E.H. Taylor, Jr.",
+  "type": "Bottled in Bond",
+  "status": "current",
+  "notes": "Bottled-in-bond \u00b7 18-year blend \u00b7 2021"
+ },
+ {
+  "id": "bt-stagg-stagg-formerly-stagg-jr",
+  "name": "Stagg (formerly Stagg Jr.)",
+  "collection": "Stagg",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "Barrel proof, uncut & unfiltered \u00b7 batches (e.g. 23A) \u00b7 Mash Bill #1 \u00b7 note the batch in My notes"
+ },
+ {
+  "id": "bt-stagg-george-t-stagg",
+  "name": "George T. Stagg",
+  "collection": "Stagg",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "Buffalo Trace Antique Collection \u00b7 barrel proof (often 130\u2013140s) \u00b7 15+ years"
+ },
+ {
+  "id": "bt-sazerac-sazerac-rye",
+  "name": "Sazerac Rye",
+  "collection": "Sazerac",
+  "type": "Rye",
+  "status": "current",
+  "notes": "90 proof \u00b7 ~6 years \u00b7 'Baby Saz'"
+ },
+ {
+  "id": "bt-sazerac-sazerac-rye-18-year",
+  "name": "Sazerac Rye 18 Year",
+  "collection": "Sazerac",
+  "type": "Rye",
+  "status": "current",
+  "notes": "Buffalo Trace Antique Collection \u00b7 90 proof"
+ },
+ {
+  "id": "bt-sazerac-thomas-h-handy-sazerac",
+  "name": "Thomas H. Handy Sazerac",
+  "collection": "Sazerac",
+  "type": "Rye",
+  "status": "current",
+  "notes": "Buffalo Trace Antique Collection \u00b7 barrel proof rye \u00b7 ~6 years"
+ },
+ {
+  "id": "bt-elmer-t-lee-single-barrel",
+  "name": "Elmer T. Lee Single Barrel",
+  "collection": "Elmer T. Lee",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "90 proof \u00b7 Mash Bill #2"
+ },
+ {
+  "id": "bt-elmer-t-lee-100-year-tribute",
+  "name": "Elmer T. Lee 100 Year Tribute",
+  "collection": "Elmer T. Lee",
+  "type": "Bourbon",
+  "status": "discontinued",
+  "notes": "100 proof \u00b7 2019 one-time release"
+ },
+ {
+  "id": "bt-rock-hill-farms-single-barrel",
+  "name": "Rock Hill Farms Single Barrel",
+  "collection": "Rock Hill Farms",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "100 proof \u00b7 Mash Bill #2"
+ },
+ {
+  "id": "bt-hancocks-presidents-reserve-single-barrel",
+  "name": "Hancock's President's Reserve Single Barrel",
+  "collection": "Hancock's",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "88.9 proof \u00b7 Mash Bill #2"
+ },
+ {
+  "id": "bt-ancient-age-ancient-age",
+  "name": "Ancient Age",
+  "collection": "Ancient Age",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "80 proof"
+ },
+ {
+  "id": "bt-ancient-age-ancient-age-90",
+  "name": "Ancient Age 90",
+  "collection": "Ancient Age",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "90 proof"
+ },
+ {
+  "id": "bt-ancient-age-10-star",
+  "name": "Ancient Age 10 Star",
+  "collection": "Ancient Age",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "90 proof"
+ },
+ {
+  "id": "bt-ancient-age-ancient-ancient-age-10-year",
+  "name": "Ancient Ancient Age 10 Year",
+  "collection": "Ancient Age",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "86 proof \u00b7 'AAA 10' \u00b7 mostly Japan"
+ },
+ {
+  "id": "bt-benchmark-old-no-8",
+  "name": "Benchmark Old No. 8",
+  "collection": "Benchmark",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "80 proof"
+ },
+ {
+  "id": "bt-benchmark-top-floor",
+  "name": "Benchmark Top Floor",
+  "collection": "Benchmark",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "86 proof"
+ },
+ {
+  "id": "bt-benchmark-small-batch",
+  "name": "Benchmark Small Batch",
+  "collection": "Benchmark",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "90 proof"
+ },
+ {
+  "id": "bt-benchmark-bonded",
+  "name": "Benchmark Bonded",
+  "collection": "Benchmark",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "Bottled-in-bond \u00b7 100 proof"
+ },
+ {
+  "id": "bt-benchmark-full-proof",
+  "name": "Benchmark Full Proof",
+  "collection": "Benchmark",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "125 proof"
+ },
+ {
+  "id": "bt-benchmark-single-barrel",
+  "name": "Benchmark Single Barrel",
+  "collection": "Benchmark",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "100 proof"
+ },
+ {
+  "id": "bt-old-charter-8",
+  "name": "Old Charter 8",
+  "collection": "Old Charter",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "80 proof"
+ },
+ {
+  "id": "bt-old-charter-oak-french-oak",
+  "name": "Old Charter Oak \u2013 French Oak",
+  "collection": "Old Charter",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "Old Charter Oak series \u00b7 92 proof \u00b7 limited"
+ },
+ {
+  "id": "bt-old-charter-oak-chinkapin",
+  "name": "Old Charter Oak \u2013 Chinkapin",
+  "collection": "Old Charter",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "Old Charter Oak series \u00b7 92 proof \u00b7 limited"
+ },
+ {
+  "id": "bt-old-charter-oak-mongolian-oak",
+  "name": "Old Charter Oak \u2013 Mongolian Oak",
+  "collection": "Old Charter",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "Old Charter Oak series \u00b7 92 proof \u00b7 limited"
+ },
+ {
+  "id": "bt-old-charter-oak-canadian-oak",
+  "name": "Old Charter Oak \u2013 Canadian Oak",
+  "collection": "Old Charter",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "Old Charter Oak series \u00b7 92 proof \u00b7 limited"
+ },
+ {
+  "id": "bt-old-charter-oak-spanish-oak",
+  "name": "Old Charter Oak \u2013 Spanish Oak",
+  "collection": "Old Charter",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "Old Charter Oak series \u00b7 92 proof \u00b7 limited"
+ },
+ {
+  "id": "bt-old-taylor-6-year",
+  "name": "Old Taylor 6 Year",
+  "collection": "Old Taylor",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "80 proof"
+ },
+ {
+  "id": "bt-traveller-blend-no-40",
+  "name": "Traveller Blend No. 40",
+  "collection": "Traveller",
+  "type": "Blended Whiskey",
+  "status": "current",
+  "notes": "Chris Stapleton collaboration \u00b7 90 proof \u00b7 2023"
+ },
+ {
+  "id": "bt-prohibition-collection-mirror-brook",
+  "name": "Prohibition Collection Mirror Brook",
+  "collection": "Prohibition Collection",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "Prohibition Collection \u00b7 375 ml"
+ },
+ {
+  "id": "bt-prohibition-collection-very-oldest-procurable",
+  "name": "Prohibition Collection Very Oldest Procurable",
+  "collection": "Prohibition Collection",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "Prohibition Collection \u00b7 375 ml"
+ },
+ {
+  "id": "bt-prohibition-collection-andersons-belle",
+  "name": "Prohibition Collection Anderson's Belle",
+  "collection": "Prohibition Collection",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "Prohibition Collection \u00b7 375 ml"
+ },
+ {
+  "id": "bt-prohibition-collection-old-fashioned-mountain-corn",
+  "name": "Prohibition Collection Old Fashioned Mountain Corn",
+  "collection": "Prohibition Collection",
+  "type": "Bourbon",
+  "status": "current",
+  "notes": "Prohibition Collection \u00b7 375 ml"
+ },
+ {
+  "id": "bt-prohibition-collection-silver-wedding-rye",
+  "name": "Prohibition Collection Silver Wedding Rye",
+  "collection": "Prohibition Collection",
+  "type": "Rye",
+  "status": "current",
+  "notes": "Prohibition Collection \u00b7 375 ml"
+ }
+]

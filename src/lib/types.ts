@@ -1,12 +1,13 @@
-// One row in the inventory: a catalog piece (shipped in src/data/catalog.json)
-// or a piece the owner added by hand, merged with whether they own it.
+// One row in an inventory: a catalog entry (shipped in src/data/catalogs/<area>.json)
+// or something the owner added by hand, merged with whether they own / want it.
 export type Item = {
   id: string;
+  area: string; // key in src/lib/areas.ts
   name: string;
   collection: string;
   type: string;
   sku: string | null;
-  image: string | null; // site-relative URL (/items/… for catalog, /api/images/… for custom)
+  image: string | null; // site-relative URL (/items/…, /api/images/…, or /api/cover/<id> for remote photos)
   status: "current" | "discontinued" | "unknown";
   notes: string;
   custom: boolean;
@@ -15,6 +16,7 @@ export type Item = {
   owned: boolean;
   qty: number;
   note: string; // the owner's own note (condition, where bought…)
+  wish: boolean; // on the wishlist
 };
 
 export type Component = { id: string; qty: number };
@@ -50,11 +52,12 @@ export type CatalogEntry = {
   name: string;
   collection: string;
   type: string;
-  sku: string | null;
-  image: string | null;
-  source_url: string | null;
-  status: Item["status"];
-  notes: string | null;
+  sku?: string | null;
+  image?: string | null; // local photo under public/
+  image_url?: string | null; // remote photo, fetched + cached by /api/cover/<id>
+  source_url?: string | null;
+  status?: Item["status"];
+  notes?: string | null;
   is_set?: boolean;
   components?: Component[];
 };
@@ -64,6 +67,11 @@ export const COLLECTION_ORDER = [
   "Classic", "Green Trim", "Gold", "Tartan", "Peppermint", "Red Trim", "Red Wine Trim", "Magenta Band",
   "Garland", "Grove", "Holly", "Polka Dot", "Black & White", "Wreath",
   "Yuletide", "Village", "Sculpted/Figural", "Melamine", "250th Anniversary", "Annual", "Ornaments",
+  // Buffalo Trace Distillery brands, flagship first
+  "Buffalo Trace", "Eagle Rare", "Blanton's", "W.L. Weller", "Daniel Weller", "Van Winkle", "Colonel E.H. Taylor, Jr.",
+  "Stagg", "Sazerac", "Elmer T. Lee", "Rock Hill Farms", "Hancock's",
+  // Penelope series
+  "Core", "Classic Series", "Cooper Series", "Estate Collection", "Architects of Golf",
 ];
 
 const PALETTE: Record<string, string> = {

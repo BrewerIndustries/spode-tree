@@ -1,4 +1,4 @@
-# Deploying Spode Tree
+# Deploying Collections (repo: spode-tree)
 
 The jarvis server (`dan@100.102.159.57`) runs both environments. Each is a git checkout
 that pulls through a read-only deploy key (`~/.ssh/spode-tree-deploy`, host alias
@@ -6,16 +6,20 @@ that pulls through a read-only deploy key (`~/.ssh/spode-tree-deploy`, host alia
 
 | Env  | Branch | Path                     | Port | Service            | URL                              |
 | ---- | ------ | ------------------------ | ---- | ------------------ | -------------------------------- |
-| PROD | `main` | `/opt/spode-tree`      | 4860 | `spode-tree`     | https://spode.dabrewer.dev     |
-| DEV  | `dev`  | `/opt/spode-tree-dev`  | 4870 | `spode-tree-dev` | https://spode.dev.dabrewer.dev |
+| PROD | `main` | `/opt/spode-tree`      | 4860 | `spode-tree`     | https://collections.dabrewer.dev     |
+| DEV  | `dev`  | `/opt/spode-tree-dev`  | 4870 | `spode-tree-dev` | https://collections.dev.dabrewer.dev |
 
 Each environment has its own SQLite DB at `data/spode.db (+ data/images/ for photos of pieces you add)`. Dev's `.env` holds
-`JARVIS_ENV=dev`; prod has no `.env`, or one without that line.
+`JARVIS_ENV=dev`; prod's `.env` has no such line.
+
+Both `.env` files need `ANTHROPIC_API_KEY` for "✨ Add with AI" (optional
+`BRAVE_SEARCH_API_KEY` for better web image search); see `.env.example`.
+The old `spode.*` hostnames 301 to `collections.*` (see nginx.conf).
 
 ## Tailnet-only
 
-1. **DNS**: dev uses the `*.dev.dabrewer.dev` wildcard. Prod has an explicit **A record
-   `spode` → `100.102.159.57`** (DNS-only). Both resolve to the Tailscale IP, so only
+1. **DNS**: dev uses the `*.dev.dabrewer.dev` wildcard. Prod has explicit **A records
+   `collections` and `spode` → `100.102.159.57`** (DNS-only). Both resolve to the Tailscale IP, so only
    tailnet devices can connect.
 2. **nginx**: both server blocks carry `allow 100.64.0.0/10; allow 127.0.0.1; deny all;`, so a
    request that reaches the box any other way (for example from the LAN) gets a 403.
@@ -54,3 +58,15 @@ sudo systemctl enable --now spode-tree
 # nginx: append the prod block from deploy/nginx.conf → sudo nginx -t && sudo systemctl reload nginx
 # DNS (prod only): A spode → 100.102.159.57, proxied:false (Cloudflare API, token in /etc/cloudflare/credentials.ini)
 ```
+
+## Funko catalog (not in git)
+
+The full Funko catalog (~28k entries) is built from POP's Today's export, shared with
+Dan for personal use. The repo is public, so it lives only in each server's data dir:
+
+```bash
+scp pops_today_all_pops.csv dan@100.102.159.57:/tmp/
+ssh dan@100.102.159.57 'cd /opt/spode-tree-dev && python3 scripts/build-funko-popstoday.py /tmp/pops_today_all_pops.csv data/catalogs/funko.json && sudo systemctl restart spode-tree-dev'
+```
+
+Without it the app falls back to the shipped 2021 open dataset (`src/data/catalogs/funko.json`).

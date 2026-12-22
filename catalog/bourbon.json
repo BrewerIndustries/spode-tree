@@ -1,0 +1,917 @@
+{
+ "_sources": [
+  "https://thewhiskeywash.com/whiskey-articles/every-whiskey-made-at-buffalo-trace-distillery-the-complete-guide/",
+  "https://uproxx.com/life/buffalo-trace-brands-ranked",
+  "https://thespiritseducator.com/penelope",
+  "https://www.bevnet.com/pr/2024/09/26/penelope-bourbon-introduces-premium-2024-estate-collection",
+  "https://www.bevnet.com/pr/2026/06/09/penelope-bourbon-launches-classic-series-introducing-kentucky-straight-bourbon-whiskey-and-straight-rye",
+  "https://www.fredminnick.com/2026/05/13/penelope-bourbon-launches-architects-of-golf-trio/",
+  "https://breakingbourbon.com/bourbon-whiskey-press-releases/penelope-bourbon-introduces-madagascar-the-latest-release-in-its-cooper-series"
+ ],
+ "entries": [
+  {
+   "area": "buffalo-trace",
+   "brand": "Buffalo Trace",
+   "name": "Kentucky Straight Bourbon",
+   "style": "Bourbon",
+   "notes": "90 proof \u00b7 NAS (about 8 years) \u00b7 Mash Bill #1 (low rye)",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Buffalo Trace",
+   "name": "Single Barrel Select",
+   "style": "Bourbon",
+   "notes": "Store-pick single barrels \u00b7 90 proof \u00b7 Mash Bill #1",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Buffalo Trace",
+   "name": "Kosher Wheat Recipe",
+   "style": "Bourbon",
+   "notes": "Wheated bourbon \u00b7 94 proof \u00b7 ~7 years \u00b7 cRc kosher",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Buffalo Trace",
+   "name": "Kosher Rye Recipe",
+   "style": "Bourbon",
+   "notes": "Bourbon (rye recipe) \u00b7 94 proof \u00b7 ~7 years \u00b7 cRc kosher",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Buffalo Trace",
+   "name": "Bourbon Cream",
+   "style": "Bourbon",
+   "notes": "Bourbon cream liqueur \u00b7 30 proof",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Buffalo Trace",
+   "name": "Experimental Collection",
+   "style": "Bourbon",
+   "notes": "375 ml one-off experiments (grains, oak, entry proof, warehouses) \u00b7 note the release in My notes",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Buffalo Trace",
+   "name": "Single Oak Project",
+   "style": "Bourbon",
+   "notes": "2011\u20132014 \u00b7 192 single-barrel 375 ml bottles \u00b7 note the barrel number in My notes",
+   "status": "discontinued"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Buffalo Trace",
+   "name": "O.F.C. Vintage",
+   "style": "Bourbon",
+   "notes": "Vintage-dated Old Fire Copper bourbon in crystal decanter \u00b7 note the vintage year in My notes",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Buffalo Trace",
+   "name": "Kosher Straight Rye",
+   "style": "Rye",
+   "notes": "Rye \u00b7 94 proof \u00b7 ~7 years \u00b7 cRc kosher",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Buffalo Trace",
+   "name": "White Dog Mash #1",
+   "style": "White Dog",
+   "notes": "Unaged new-make \u00b7 125 proof",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Buffalo Trace",
+   "name": "White Dog Wheated Mash",
+   "style": "White Dog",
+   "notes": "Unaged new-make \u00b7 125 proof",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Buffalo Trace",
+   "name": "White Dog Rye Mash",
+   "style": "White Dog",
+   "notes": "Unaged new-make \u00b7 125 proof",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Eagle Rare",
+   "name": "10 Year",
+   "style": "Bourbon",
+   "notes": "90 proof \u00b7 single barrel \u00b7 Mash Bill #1",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Eagle Rare",
+   "name": "10 Year Single Barrel Select",
+   "style": "Bourbon",
+   "notes": "Store pick \u00b7 90 proof",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Eagle Rare",
+   "name": "12 Year",
+   "style": "Bourbon",
+   "notes": "Export / special release \u00b7 90 proof",
+   "status": "discontinued"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Eagle Rare",
+   "name": "17 Year",
+   "style": "Bourbon",
+   "notes": "Buffalo Trace Antique Collection \u00b7 101 proof \u00b7 annual",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Eagle Rare",
+   "name": "25 Year",
+   "style": "Bourbon",
+   "notes": "101 proof \u00b7 crystal decanter \u00b7 first released 2023",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Eagle Rare",
+   "name": "Double Eagle Very Rare 20 Year",
+   "style": "Bourbon",
+   "notes": "90 proof \u00b7 hand-blown crystal decanter",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Eagle Rare",
+   "name": "101",
+   "style": "Bourbon",
+   "notes": "Older 101-proof Eagle Rare (Seagram era)",
+   "status": "discontinued"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Blanton's",
+   "name": "Original Single Barrel",
+   "style": "Bourbon",
+   "notes": "93 proof \u00b7 Mash Bill #2 (high rye) \u00b7 Warehouse H \u00b7 collect the 8 stopper letters",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Blanton's",
+   "name": "Gold Edition",
+   "style": "Bourbon",
+   "notes": "103 proof \u00b7 single barrel \u00b7 mostly export",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Blanton's",
+   "name": "Straight from the Barrel",
+   "style": "Bourbon",
+   "notes": "Barrel proof, uncut & unfiltered \u00b7 mostly export",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Blanton's",
+   "name": "Special Reserve",
+   "style": "Bourbon",
+   "notes": "80 proof \u00b7 green label \u00b7 export",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Blanton's",
+   "name": "Black",
+   "style": "Bourbon",
+   "notes": "80 proof \u00b7 Japan export",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Blanton's",
+   "name": "Red",
+   "style": "Bourbon",
+   "notes": "Takara Red \u00b7 Japan export",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Blanton's",
+   "name": "Silver Edition",
+   "style": "Bourbon",
+   "notes": "98 proof \u00b7 duty-free",
+   "status": "discontinued"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "W.L. Weller",
+   "name": "Special Reserve",
+   "style": "Wheated Bourbon",
+   "notes": "90 proof \u00b7 wheated \u00b7 the 'green label'",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "W.L. Weller",
+   "name": "Antique 107",
+   "style": "Wheated Bourbon",
+   "notes": "107 proof \u00b7 wheated",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "W.L. Weller",
+   "name": "12 Year",
+   "style": "Wheated Bourbon",
+   "notes": "90 proof \u00b7 wheated \u00b7 12 years",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "W.L. Weller",
+   "name": "Full Proof",
+   "style": "Wheated Bourbon",
+   "notes": "114 proof \u00b7 non-chill filtered \u00b7 barrel-entry proof",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "W.L. Weller",
+   "name": "Single Barrel",
+   "style": "Wheated Bourbon",
+   "notes": "97 proof \u00b7 single barrel \u00b7 introduced 2020",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "W.L. Weller",
+   "name": "C.Y.P.B.",
+   "style": "Wheated Bourbon",
+   "notes": "Craft Your Perfect Bourbon \u00b7 95 proof \u00b7 fan-designed recipe",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "W.L. Weller",
+   "name": "Millennium",
+   "style": "Wheated Bourbon",
+   "notes": "Blend of 18\u201323+ year wheated bourbons \u00b7 2023",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "W.L. Weller",
+   "name": "Aged 7 Years",
+   "style": "Wheated Bourbon",
+   "notes": "Older 7-year label \u00b7 90 proof",
+   "status": "discontinued"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "W.L. Weller",
+   "name": "William Larue Weller",
+   "style": "Wheated Bourbon",
+   "notes": "Buffalo Trace Antique Collection \u00b7 barrel proof (usually 120s) \u00b7 12+ years",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Daniel Weller",
+   "name": "Emmer Wheat Recipe",
+   "style": "Wheated Bourbon",
+   "notes": "Ancient emmer-wheat recipe \u00b7 2023 \u00b7 ultra-limited",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Daniel Weller",
+   "name": "Wheated Bourbon (later releases)",
+   "style": "Wheated Bourbon",
+   "notes": "Later Daniel Weller releases \u00b7 note the batch/year in My notes",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Van Winkle",
+   "name": "Old Rip Van Winkle 10 Year",
+   "style": "Wheated Bourbon",
+   "notes": "107 proof \u00b7 wheated \u00b7 annual allocation",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Van Winkle",
+   "name": "Van Winkle Special Reserve 12 Year Lot B",
+   "style": "Wheated Bourbon",
+   "notes": "90.4 proof \u00b7 wheated \u00b7 annual allocation",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Van Winkle",
+   "name": "Pappy Van Winkle's Family Reserve 15 Year",
+   "style": "Wheated Bourbon",
+   "notes": "107 proof \u00b7 wheated",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Van Winkle",
+   "name": "Pappy Van Winkle's Family Reserve 20 Year",
+   "style": "Wheated Bourbon",
+   "notes": "90.4 proof \u00b7 wheated",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Van Winkle",
+   "name": "Pappy Van Winkle's Family Reserve 23 Year",
+   "style": "Wheated Bourbon",
+   "notes": "95.6 proof \u00b7 wheated",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Van Winkle",
+   "name": "Old Rip Van Winkle 25 Year",
+   "style": "Wheated Bourbon",
+   "notes": "Decanter \u00b7 2017 one-time release",
+   "status": "discontinued"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Van Winkle",
+   "name": "Van Winkle Family Reserve Rye 13 Year",
+   "style": "Rye",
+   "notes": "95.6 proof \u00b7 annual allocation",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Colonel E.H. Taylor, Jr.",
+   "name": "Small Batch",
+   "style": "Bottled in Bond",
+   "notes": "Bottled-in-bond \u00b7 100 proof",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Colonel E.H. Taylor, Jr.",
+   "name": "Single Barrel",
+   "style": "Bottled in Bond",
+   "notes": "Bottled-in-bond \u00b7 100 proof",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Colonel E.H. Taylor, Jr.",
+   "name": "Barrel Proof",
+   "style": "Bottled in Bond",
+   "notes": "Uncut, unfiltered \u00b7 batch proofs ~120\u2013130",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Colonel E.H. Taylor, Jr.",
+   "name": "Straight Rye",
+   "style": "Rye",
+   "notes": "Bottled-in-bond rye \u00b7 100 proof \u00b7 rye & malted barley, no corn",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Colonel E.H. Taylor, Jr.",
+   "name": "Barrel Proof Rye",
+   "style": "Rye",
+   "notes": "Uncut rye \u00b7 ~129 proof",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Colonel E.H. Taylor, Jr.",
+   "name": "Four Grain",
+   "style": "Bottled in Bond",
+   "notes": "Bottled-in-bond \u00b7 corn, rye, wheat, malted barley \u00b7 limited",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Colonel E.H. Taylor, Jr.",
+   "name": "Seasoned Wood",
+   "style": "Bottled in Bond",
+   "notes": "Bottled-in-bond \u00b7 experimental barrel seasoning \u00b7 limited",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Colonel E.H. Taylor, Jr.",
+   "name": "Cured Oak",
+   "style": "Bottled in Bond",
+   "notes": "Bottled-in-bond \u00b7 2016 \u00b7 limited",
+   "status": "discontinued"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Colonel E.H. Taylor, Jr.",
+   "name": "Old Fashioned Sour Mash",
+   "style": "Bottled in Bond",
+   "notes": "Bottled-in-bond \u00b7 2011 \u00b7 limited",
+   "status": "discontinued"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Colonel E.H. Taylor, Jr.",
+   "name": "Warehouse C Tornado Surviving",
+   "style": "Bottled in Bond",
+   "notes": "Bottled-in-bond \u00b7 2011 \u00b7 barrels that survived the 2006 tornado",
+   "status": "discontinued"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Colonel E.H. Taylor, Jr.",
+   "name": "Amaranth Grain of the Gods",
+   "style": "Bottled in Bond",
+   "notes": "Bottled-in-bond \u00b7 amaranth in the mash \u00b7 2021",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Colonel E.H. Taylor, Jr.",
+   "name": "18 Year Marriage",
+   "style": "Bottled in Bond",
+   "notes": "Bottled-in-bond \u00b7 18-year blend \u00b7 2021",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Stagg",
+   "name": "Stagg (formerly Stagg Jr.)",
+   "style": "Bourbon",
+   "notes": "Barrel proof, uncut & unfiltered \u00b7 batches (e.g. 23A) \u00b7 Mash Bill #1 \u00b7 note the batch in My notes",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Stagg",
+   "name": "George T. Stagg",
+   "style": "Bourbon",
+   "notes": "Buffalo Trace Antique Collection \u00b7 barrel proof (often 130\u2013140s) \u00b7 15+ years",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Sazerac",
+   "name": "Sazerac Rye",
+   "style": "Rye",
+   "notes": "90 proof \u00b7 ~6 years \u00b7 'Baby Saz'",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Sazerac",
+   "name": "Sazerac Rye 18 Year",
+   "style": "Rye",
+   "notes": "Buffalo Trace Antique Collection \u00b7 90 proof",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Sazerac",
+   "name": "Thomas H. Handy Sazerac",
+   "style": "Rye",
+   "notes": "Buffalo Trace Antique Collection \u00b7 barrel proof rye \u00b7 ~6 years",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Elmer T. Lee",
+   "name": "Single Barrel",
+   "style": "Bourbon",
+   "notes": "90 proof \u00b7 Mash Bill #2",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Elmer T. Lee",
+   "name": "100 Year Tribute",
+   "style": "Bourbon",
+   "notes": "100 proof \u00b7 2019 one-time release",
+   "status": "discontinued"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Rock Hill Farms",
+   "name": "Single Barrel",
+   "style": "Bourbon",
+   "notes": "100 proof \u00b7 Mash Bill #2",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Hancock's",
+   "name": "President's Reserve Single Barrel",
+   "style": "Bourbon",
+   "notes": "88.9 proof \u00b7 Mash Bill #2",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Ancient Age",
+   "name": "Ancient Age",
+   "style": "Bourbon",
+   "notes": "80 proof",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Ancient Age",
+   "name": "Ancient Age 90",
+   "style": "Bourbon",
+   "notes": "90 proof",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Ancient Age",
+   "name": "10 Star",
+   "style": "Bourbon",
+   "notes": "90 proof",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Ancient Age",
+   "name": "Ancient Ancient Age 10 Year",
+   "style": "Bourbon",
+   "notes": "86 proof \u00b7 'AAA 10' \u00b7 mostly Japan",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Benchmark",
+   "name": "Old No. 8",
+   "style": "Bourbon",
+   "notes": "80 proof",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Benchmark",
+   "name": "Top Floor",
+   "style": "Bourbon",
+   "notes": "86 proof",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Benchmark",
+   "name": "Small Batch",
+   "style": "Bourbon",
+   "notes": "90 proof",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Benchmark",
+   "name": "Bonded",
+   "style": "Bourbon",
+   "notes": "Bottled-in-bond \u00b7 100 proof",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Benchmark",
+   "name": "Full Proof",
+   "style": "Bourbon",
+   "notes": "125 proof",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Benchmark",
+   "name": "Single Barrel",
+   "style": "Bourbon",
+   "notes": "100 proof",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Old Charter",
+   "name": "8",
+   "style": "Bourbon",
+   "notes": "80 proof",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Old Charter",
+   "name": "Oak \u2013 French Oak",
+   "style": "Bourbon",
+   "notes": "Old Charter Oak series \u00b7 92 proof \u00b7 limited",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Old Charter",
+   "name": "Oak \u2013 Chinkapin",
+   "style": "Bourbon",
+   "notes": "Old Charter Oak series \u00b7 92 proof \u00b7 limited",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Old Charter",
+   "name": "Oak \u2013 Mongolian Oak",
+   "style": "Bourbon",
+   "notes": "Old Charter Oak series \u00b7 92 proof \u00b7 limited",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Old Charter",
+   "name": "Oak \u2013 Canadian Oak",
+   "style": "Bourbon",
+   "notes": "Old Charter Oak series \u00b7 92 proof \u00b7 limited",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Old Charter",
+   "name": "Oak \u2013 Spanish Oak",
+   "style": "Bourbon",
+   "notes": "Old Charter Oak series \u00b7 92 proof \u00b7 limited",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Old Taylor",
+   "name": "6 Year",
+   "style": "Bourbon",
+   "notes": "80 proof",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Traveller",
+   "name": "Blend No. 40",
+   "style": "Blended Whiskey",
+   "notes": "Chris Stapleton collaboration \u00b7 90 proof \u00b7 2023",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Prohibition Collection",
+   "name": "Mirror Brook",
+   "style": "Bourbon",
+   "notes": "Prohibition Collection \u00b7 375 ml",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Prohibition Collection",
+   "name": "Very Oldest Procurable",
+   "style": "Bourbon",
+   "notes": "Prohibition Collection \u00b7 375 ml",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Prohibition Collection",
+   "name": "Anderson's Belle",
+   "style": "Bourbon",
+   "notes": "Prohibition Collection \u00b7 375 ml",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Prohibition Collection",
+   "name": "Old Fashioned Mountain Corn",
+   "style": "Bourbon",
+   "notes": "Prohibition Collection \u00b7 375 ml",
+   "status": "current"
+  },
+  {
+   "area": "buffalo-trace",
+   "brand": "Prohibition Collection",
+   "name": "Silver Wedding Rye",
+   "style": "Rye",
+   "notes": "Prohibition Collection \u00b7 375 ml",
+   "status": "current"
+  },
+  {
+   "area": "penelope",
+   "brand": "Core",
+   "name": "Four Grain",
+   "style": "Bourbon",
+   "notes": "Straight bourbon \u00b7 corn, wheat, rye, malt \u00b7 80 proof",
+   "status": "current"
+  },
+  {
+   "area": "penelope",
+   "brand": "Core",
+   "name": "Barrel Strength",
+   "style": "Bourbon",
+   "notes": "Four-grain straight bourbon \u00b7 uncut \u00b7 batch proofs ~112\u2013116 \u00b7 note the batch in My notes",
+   "status": "current"
+  },
+  {
+   "area": "penelope",
+   "brand": "Core",
+   "name": "Barrel Strength 7-Year",
+   "style": "Bourbon",
+   "notes": "Uncut \u00b7 7 years \u00b7 2026",
+   "status": "current"
+  },
+  {
+   "area": "penelope",
+   "brand": "Core",
+   "name": "Architect",
+   "style": "Bourbon",
+   "notes": "104 proof \u00b7 finished on French oak staves",
+   "status": "current"
+  },
+  {
+   "area": "penelope",
+   "brand": "Core",
+   "name": "Toasted Bourbon",
+   "style": "Bourbon",
+   "notes": "100 proof \u00b7 finished in toasted barrels \u00b7 5 years",
+   "status": "current"
+  },
+  {
+   "area": "penelope",
+   "brand": "Core",
+   "name": "Toasted Rye",
+   "style": "Rye",
+   "notes": "100 proof \u00b7 6 years",
+   "status": "current"
+  },
+  {
+   "area": "penelope",
+   "brand": "Core",
+   "name": "Wheated",
+   "style": "Bourbon",
+   "notes": "Wheated straight bourbon",
+   "status": "current"
+  },
+  {
+   "area": "penelope",
+   "brand": "Classic Series",
+   "name": "Kentucky Straight Bourbon",
+   "style": "Bourbon",
+   "notes": "92 proof \u00b7 2026",
+   "status": "current"
+  },
+  {
+   "area": "penelope",
+   "brand": "Classic Series",
+   "name": "Straight Rye",
+   "style": "Rye",
+   "notes": "92 proof \u00b7 2026",
+   "status": "current"
+  },
+  {
+   "area": "penelope",
+   "brand": "Cooper Series",
+   "name": "Ros\u00e9 Cask Finish",
+   "style": "Finished Bourbon",
+   "notes": "Finished in ros\u00e9 wine casks \u00b7 94 proof \u00b7 first Cooper Series release",
+   "status": "current"
+  },
+  {
+   "area": "penelope",
+   "brand": "Cooper Series",
+   "name": "Riviera",
+   "style": "Finished Bourbon",
+   "notes": "Finished in Spanish ros\u00e9 wine casks",
+   "status": "current"
+  },
+  {
+   "area": "penelope",
+   "brand": "Cooper Series",
+   "name": "Valencia",
+   "style": "Finished Bourbon",
+   "notes": "Finished in Spanish orange-wine casks \u00b7 ~95 proof",
+   "status": "current"
+  },
+  {
+   "area": "penelope",
+   "brand": "Cooper Series",
+   "name": "Tokaji",
+   "style": "Rye",
+   "notes": "Rye finished in Hungarian Tokaji wine casks \u00b7 8 years \u00b7 ~107 proof",
+   "status": "current"
+  },
+  {
+   "area": "penelope",
+   "brand": "Cooper Series",
+   "name": "Rio",
+   "style": "Finished Bourbon",
+   "notes": "Double finished in American honey and Brazilian oak casks \u00b7 98 proof",
+   "status": "current"
+  },
+  {
+   "area": "penelope",
+   "brand": "Cooper Series",
+   "name": "Havana",
+   "style": "Finished Bourbon",
+   "notes": "Finished in Caribbean rum and maple syrup casks",
+   "status": "current"
+  },
+  {
+   "area": "penelope",
+   "brand": "Cooper Series",
+   "name": "Madagascar",
+   "style": "Finished Bourbon",
+   "notes": "99 proof \u00b7 Four Grain base \u00b7 November 2026",
+   "status": "current"
+  },
+  {
+   "area": "penelope",
+   "brand": "Estate Collection",
+   "name": "Founders Reserve",
+   "style": "Wheat Whiskey",
+   "notes": "Straight wheat whiskey (95% wheat) \u00b7 11 years \u00b7 cask strength \u00b7 lots B\u2013F (107.6\u2013118.4 proof) \u00b7 note the lot",
+   "status": "current"
+  },
+  {
+   "area": "penelope",
+   "brand": "Estate Collection",
+   "name": "Private Select",
+   "style": "Bourbon",
+   "notes": "9-year straight bourbon blend \u00b7 101.2 proof \u00b7 annual",
+   "status": "current"
+  },
+  {
+   "area": "penelope",
+   "brand": "Estate Collection",
+   "name": "Single Barrel 21%",
+   "style": "Bourbon",
+   "notes": "10 years \u00b7 21% rye \u00b7 98 proof",
+   "status": "current"
+  },
+  {
+   "area": "penelope",
+   "brand": "Estate Collection",
+   "name": "Single Barrel 36%",
+   "style": "Bourbon",
+   "notes": "10 years \u00b7 36% rye \u00b7 105 proof",
+   "status": "current"
+  },
+  {
+   "area": "penelope",
+   "brand": "Architects of Golf",
+   "name": "Hole 1",
+   "style": "Bourbon",
+   "notes": "94 proof \u00b7 2026 trio",
+   "status": "current"
+  },
+  {
+   "area": "penelope",
+   "brand": "Architects of Golf",
+   "name": "Hole 2",
+   "style": "Bourbon",
+   "notes": "94 proof \u00b7 2026 trio",
+   "status": "current"
+  },
+  {
+   "area": "penelope",
+   "brand": "Architects of Golf",
+   "name": "Hole 3",
+   "style": "Bourbon",
+   "notes": "94 proof \u00b7 2026 trio",
+   "status": "current"
+  },
+  {
+   "area": "penelope",
+   "brand": "Ready to Pour",
+   "name": "Peach Old Fashioned",
+   "style": "Cocktail",
+   "notes": "Bottled cocktail",
+   "status": "current"
+  },
+  {
+   "area": "penelope",
+   "brand": "Ready to Pour",
+   "name": "Black Walnut Old Fashioned",
+   "style": "Cocktail",
+   "notes": "Bottled cocktail",
+   "status": "current"
+  }
+ ]
+}

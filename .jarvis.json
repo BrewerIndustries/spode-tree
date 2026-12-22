@@ -1,12 +1,30 @@
 {
-  "id": "spode",
-  "name": "Spode Christmas Tree",
+  "id": "collections",
+  "name": "Collections",
   "category": "standalone",
-  "description": "Collection inventory for the Spode Christmas Tree china line: every piece with a photo, a checkbox for what's in the cabinet (plus quantity and notes), and filters for have/need, sub-line (Classic, Gold, Tartan…) and item type. Pieces missing from the catalog can be added with a photo. Tailnet-only.",
-  "tech": ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS v4", "SQLite (better-sqlite3)"],
-  "status": { "prod": "live", "dev": "live" },
+  "description": "Collection tracker for Dan's collections: Spode Christmas Tree, Funko Pop! and Bourbon (Buffalo Trace, Penelope, and any other bottle). Spode, Funko, Buffalo Trace and Penelope have full catalogs with a have/need checkbox; every area has a wishlist; items can be added by web image search or by an AI assistant that identifies them from a description or photo. Tailnet-only.",
+  "tech": [
+    "Next.js 16",
+    "React 19",
+    "TypeScript",
+    "Tailwind CSS v4",
+    "SQLite (better-sqlite3)",
+    "Claude API"
+  ],
+  "status": {
+    "prod": "live",
+    "dev": "live"
+  },
   "deploy": {
-    "prod": { "port": 4860, "https": true, "url": "https://spode.dabrewer.dev" },
-    "dev":  { "port": 4870, "https": true, "url": "https://spode.dev.dabrewer.dev" }
+    "prod": {
+      "port": 4860,
+      "https": true,
+      "url": "https://collections.dabrewer.dev"
+    },
+    "dev": {
+      "port": 4870,
+      "https": true,
+      "url": "https://collections.dev.dabrewer.dev"
+    }
   }
 }

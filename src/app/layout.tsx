@@ -2,9 +2,9 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Spode Christmas Tree",
-  description: "Inventory of the Spode Christmas Tree china line — what's in the collection and what's still to find.",
-  appleWebApp: { capable: true, title: "Spode Tree", statusBarStyle: "default" },
+  title: "Collections",
+  description: "Dan's collections: Spode Christmas Tree, Funko Pop!, and bourbon — what's in the collection, what's still to find, and the wishlist.",
+  appleWebApp: { capable: true, title: "Collections", statusBarStyle: "default" },
 };
 
 export const viewport: Viewport = {
