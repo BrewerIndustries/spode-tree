@@ -1,11 +1,13 @@
 import { createHash } from "crypto";
 import { existsSync, statSync } from "fs";
 import { readFile, writeFile } from "fs/promises";
-import { join } from "path";
+import { dirname, join, resolve, sep } from "path";
 import { NextRequest, NextResponse } from "next/server";
 import { areaByKey } from "@/lib/areas";
 import { catalogEntry } from "@/lib/catalog";
 import { COVER_DIR, getDb } from "@/lib/db";
+
+const DATA_DIR = dirname(COVER_DIR);
 import { download, extFor, MIME } from "@/lib/images";
 import { notFound } from "@/lib/http";
 import { searchImages } from "@/lib/search";
@@ -84,7 +86,18 @@ async function fetchCover(id: string, hash: string): Promise<string | null> {
 
 export async function GET(_req: NextRequest, { params }: { params: Promise<{ id: string }> }) {
   const id = decodeURIComponent((await params).id);
-  if (!catalogEntry(id)) return notFound();
+  const entry = catalogEntry(id);
+  if (!entry) return notFound();
+  // Photos that came with a server-side catalog (POP's Today's export).
+  if (entry.image_file) {
+    const path = resolve(DATA_DIR, entry.image_file);
+    if (path.startsWith(DATA_DIR + sep) && existsSync(path)) {
+      const ext = path.split(".").pop()!.toLowerCase();
+      return new NextResponse(new Uint8Array(await readFile(path)), {
+        headers: { "Content-Type": MIME[ext] ?? "image/jpeg", "Cache-Control": "public, max-age=604800" },
+      });
+    }
+  }
   getDb(); // creates data/covers on a fresh install
   const hash = createHash("sha1").update(id).digest("hex");
   let file = cached(hash);

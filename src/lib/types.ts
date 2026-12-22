@@ -55,6 +55,7 @@ export type CatalogEntry = {
   sku?: string | null;
   image?: string | null; // local photo under public/
   image_url?: string | null; // remote photo, fetched + cached by /api/cover/<id>
+  image_file?: string | null; // photo shipped with a server-side catalog, relative to the data dir
   source_url?: string | null;
   status?: Item["status"];
   notes?: string | null;

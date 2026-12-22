@@ -12,6 +12,7 @@ next-env.d.ts
 /data/images
 /data/covers
 /data/catalogs
+/data/pops_images
 .env
 .env.local
 .env*.local

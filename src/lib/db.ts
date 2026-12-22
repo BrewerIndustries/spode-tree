@@ -105,7 +105,7 @@ type CustomRow = { id: string; name: string; collection: string; type: string; i
 function catalogImage(e: CatalogEntry, area: string, override?: string): string | null {
   if (override) return override;
   if (e.image) return e.image;
-  if (e.image_url || e.source_url || areaByKey(area)?.autoImage) return `/api/cover/${encodeURIComponent(e.id)}`;
+  if (e.image_file || e.image_url || e.source_url || areaByKey(area)?.autoImage) return `/api/cover/${encodeURIComponent(e.id)}`;
   return null;
 }
 

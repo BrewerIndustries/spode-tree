@@ -8,6 +8,9 @@ over the shipped (2021 open dataset) src/data/catalogs/funko.json.
 
     python3 scripts/build-funko-popstoday.py ~/Downloads/pops_today_all_pops.csv [data/catalogs/funko.json]
 
+Copy the export's pops_images/ folder into the data dir too (data/pops_images/);
+the server serves those photos directly.
+
 Ids are "funko-pt-<category>-<slug>" from the POP's Today page URL, so they stay
 stable when a newer export is imported. Photos are fetched once by the server and
 cached in data/covers/.
@@ -41,6 +44,9 @@ with open(src, encoding="utf-8-sig") as f:
         rows.append({
             "id": pid, "name": name, "collection": cat or "Other", "type": kind(name),
             "sku": (r.get("Number") or "").strip() or None,
+            # pops_images/... from the export, copied to the data dir next to the
+            # catalog; the remote URL is the fallback if a file is missing.
+            "image_file": (r.get("Picture") or "").strip() or None,
             "image_url": r.get("Picture URL") or None,
             "source_url": r["POP URL"],
             "notes": f"Released {year}" if year else None,

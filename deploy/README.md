@@ -66,6 +66,7 @@ Dan for personal use. The repo is public, so it lives only in each server's data
 
 ```bash
 scp pops_today_all_pops.csv dan@100.102.159.57:/tmp/
+rsync -a pops_images/ dan@100.102.159.57:/opt/spode-tree-dev/data/pops_images/   # ~720 MB of photos
 ssh dan@100.102.159.57 'cd /opt/spode-tree-dev && python3 scripts/build-funko-popstoday.py /tmp/pops_today_all_pops.csv data/catalogs/funko.json && sudo systemctl restart spode-tree-dev'
 ```
 
