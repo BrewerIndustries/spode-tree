@@ -168,7 +168,7 @@ function merge(s: State, base: Base): Item {
 function fromCatalog(s: State, c: CatalogEntry, area: string): Item {
   const m = s.meta.get(c.id);
   return merge(s, {
-    id: c.id, area, name: m?.name || c.name, collection: m?.collection || c.collection, type: c.type, sku: c.sku ?? null,
+    id: c.id, area, name: m?.name || c.name, collection: m?.collection || c.collection, type: c.type, sku: c.sku ?? null, year: c.year ?? null,
     image: catalogImage(c, area, s.overrides.get(c.id)), status: c.status ?? "unknown",
     notes: c.notes ?? "", custom: false, isSet: !!c.is_set,
   });
@@ -176,7 +176,7 @@ function fromCatalog(s: State, c: CatalogEntry, area: string): Item {
 
 function fromCustom(s: State, c: CustomRow): Item {
   return merge(s, {
-    id: c.id, area: c.area, name: c.name, collection: c.collection, type: c.type, sku: null,
+    id: c.id, area: c.area, name: c.name, collection: c.collection, type: c.type, sku: null, year: null,
     image: c.image, status: "unknown", notes: c.notes, custom: true, isSet: !!c.is_set,
   });
 }

@@ -65,7 +65,8 @@ export default function ItemSheet({ item, area, all, onOpen, onClose, onPatch, o
                 {item.collection}
               </span>
               <span>· {item.type}</span>
-              {item.sku && <span>· SKU {item.sku}</span>}
+              {item.sku && <span>· {item.sku.startsWith("#") ? item.sku : `SKU ${item.sku}`}</span>}
+              {item.year && <span>· {item.year}</span>}
               {item.status === "discontinued" && <span>· Discontinued</span>}
               {item.custom && <span>· Added by you</span>}
             </p>

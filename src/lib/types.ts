@@ -7,6 +7,7 @@ export type Item = {
   collection: string;
   type: string;
   sku: string | null;
+  year: number | null; // release year, where the catalog knows it
   image: string | null; // site-relative URL (/items/…, /api/images/…, or /api/cover/<id> for remote photos)
   status: "current" | "discontinued" | "unknown";
   notes: string;
@@ -54,6 +55,7 @@ export type CatalogEntry = {
   collection: string;
   type: string;
   sku?: string | null;
+  year?: number | null;
   image?: string | null; // local photo under public/
   image_url?: string | null; // remote photo, fetched + cached by /api/cover/<id>
   image_file?: string | null; // photo shipped with a server-side catalog, relative to the data dir

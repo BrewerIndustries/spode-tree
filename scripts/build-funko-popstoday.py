@@ -49,7 +49,7 @@ with open(src, encoding="utf-8-sig") as f:
             "image_file": (r.get("Picture") or "").strip() or None,
             "image_url": r.get("Picture URL") or None,
             "source_url": r["POP URL"],
-            "notes": f"Released {year}" if year else None,
+            "year": int(year) if year.isdigit() else None,
         })
 
 rows = [{k: v for k, v in e.items() if v} for e in rows]

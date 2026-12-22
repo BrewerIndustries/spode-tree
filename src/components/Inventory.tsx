@@ -10,7 +10,17 @@ import AreaHeader from "./AreaHeader";
 import Photo from "./Photo";
 
 type Own = "all" | "have" | "need" | "wish";
-type Prefs = { own: Own; collections: string[]; type: string };
+type Prefs = { own: Own; collections: string[]; type: string; sort?: Sort };
+
+type Sort = "default" | "name" | "number" | "newest" | "oldest";
+const SORT_LABEL: Record<Sort, string> = { default: "Series", name: "Name", number: "Number", newest: "Newest first", oldest: "Oldest first" };
+// Offer number / year sorts only where the catalog has them (Funko).
+function sortOptions(items: Item[]): Sort[] {
+  const out: Sort[] = ["default", "name"];
+  if (items.some((i) => i.sku && /\d/.test(i.sku))) out.push("number");
+  if (items.some((i) => i.year)) out.push("newest", "oldest");
+  return out;
+}
 
 const PAGE = 120; // cards rendered per scroll step — Funko is ~10,000
 
@@ -36,6 +46,7 @@ export default function Inventory({ areaKey, initial }: { areaKey: string; initi
   const [collections, setCollections] = useState<string[]>([]);
   const [type, setType] = useState("");
   const [q, setQ] = useState("");
+  const [sort, setSort] = useState<Sort>("default");
   const [openId, setOpenId] = useState<string | null>(null);
   const [adding, setAdding] = useState(false);
   const [error, setError] = useState("");
@@ -49,14 +60,15 @@ export default function Inventory({ areaKey, initial }: { areaKey: string; initi
     setOwn(p.own ?? "all");
     setCollections(p.collections ?? []);
     setType(p.type ?? "");
+    setSort(p.sort ?? "default");
   }, [prefsKey]);
   useEffect(() => {
     try {
-      localStorage.setItem(prefsKey, JSON.stringify({ own, collections, type }));
+      localStorage.setItem(prefsKey, JSON.stringify({ own, collections, type, sort }));
     } catch {}
-  }, [prefsKey, own, collections, type]);
+  }, [prefsKey, own, collections, type, sort]);
 
-  const filterKey = `${own}|${collections.join(",")}|${type}|${q}`;
+  const filterKey = `${own}|${collections.join(",")}|${type}|${q}|${sort}`;
   const [lastKey, setLastKey] = useState(filterKey);
   if (lastKey !== filterKey) {
     setLastKey(filterKey);
@@ -104,14 +116,20 @@ export default function Inventory({ areaKey, initial }: { areaKey: string; initi
   }, [derived, own, collections, type]);
 
   const colRank = new Map(allCollections.map((c, n) => [c, n]));
-  const visible = derived
-    .filter((i) => matchQ(i) && matchOwn(i) && matchCol(i) && matchType(i))
-    .sort(
-      (a, b) =>
-        colRank.get(a.collection)! - colRank.get(b.collection)! ||
-        a.type.localeCompare(b.type) ||
-        a.name.localeCompare(b.name),
-    );
+  const sorts = useMemo(() => sortOptions(items), [items]);
+  const byDefault = (a: Derived, b: Derived) =>
+    colRank.get(a.collection)! - colRank.get(b.collection)! || a.type.localeCompare(b.type) || a.name.localeCompare(b.name);
+  const byName = (a: Derived, b: Derived) => a.name.localeCompare(b.name) || byDefault(a, b);
+  const num = (i: Derived) => (i.sku ? parseInt(i.sku.replace(/\D/g, ""), 10) : NaN);
+  const last = (x: number) => (Number.isNaN(x) ? Infinity : x); // unknowns sort to the end
+  const compare: Record<Sort, (a: Derived, b: Derived) => number> = {
+    default: byDefault,
+    name: byName,
+    number: (a, b) => last(num(a)) - last(num(b)) || byName(a, b),
+    newest: (a, b) => last(-(a.year ?? NaN)) - last(-(b.year ?? NaN)) || byName(a, b),
+    oldest: (a, b) => last(a.year ?? NaN) - last(b.year ?? NaN) || byName(a, b),
+  };
+  const visible = derived.filter((i) => matchQ(i) && matchOwn(i) && matchCol(i) && matchType(i)).sort(compare[sorts.includes(sort) ? sort : "default"]);
   // Progress counts single items; a set counts through the pieces it contains.
   const pieces = derived.filter((i) => !i.isSet);
   const haveCount = pieces.filter((i) => i.have).length;
@@ -233,6 +251,15 @@ export default function Inventory({ areaKey, initial }: { areaKey: string; initi
                 {allTypes.map((t) => (
                   <option key={t} value={t}>
                     {t} ({counts.typ.get(t) ?? 0})
+                  </option>
+                ))}
+              </select>
+            )}
+            {sorts.length > 2 && (
+              <select className="field !w-auto min-w-0 !py-[7px]" value={sorts.includes(sort) ? sort : "default"} onChange={(e) => setSort(e.target.value as Sort)} aria-label="Sort by">
+                {sorts.map((k) => (
+                  <option key={k} value={k}>
+                    Sort: {SORT_LABEL[k]}
                   </option>
                 ))}
               </select>
@@ -419,7 +446,7 @@ function Card({ item, emoji, onToggle, onWish, onOpen }: { item: Derived; emoji:
         <span className="mt-auto flex items-center gap-1.5 text-[12px] text-[var(--muted)]">
           <span className="h-2 w-2 flex-none rounded-full" style={{ background: collectionColor(item.collection) }} />
           <span className="truncate">
-            {item.collection} · {item.type}
+            {item.collection} · {item.sku?.startsWith("#") ? `${item.sku}${item.year ? ` · ${item.year}` : ""}` : item.type}
           </span>
         </span>
       </button>
